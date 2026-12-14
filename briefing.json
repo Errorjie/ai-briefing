@@ -1,0 +1,89 @@
+{
+  "edition": "早报 · Vol. 142",
+  "date": "2026-12-14",
+  "weekday": "星期一",
+  "updatedAt": "08:00",
+  "headlineSummary": "今日主线：多模态端侧推理成本再降 40%，苹果与开源社区同步推进本地 Agent 生态；全球芯片资本开支转向推理集群。",
+  "metrics": [
+    { "label": "已扫描信源", "value": "48" },
+    { "label": "精选条目", "value": "5" },
+    { "label": "预计阅读", "value": "2 min" }
+  ],
+  "items": [
+    {
+      "id": "n1",
+      "category": "AI",
+      "tag": "焦点",
+      "hot": true,
+      "title": "新一代开源端侧模型发布：16GB 内存 Mac 可流畅跑 32B 量化版",
+      "summary": "新架构通过稀疏注意力与 KV Cache 压缩，在 Apple Silicon 上实现 42 tokens/s 生成速度，长上下文内存占用下降近一半。",
+      "bullets": [
+        "128K 上下文下首字延迟控制在 1.2 秒以内",
+        "已同步提供 MLX 与 llama.cpp 原生权重"
+      ],
+      "source": "Hacker News",
+      "time": "07:25",
+      "url": "https://news.ycombinator.com/"
+    },
+    {
+      "id": "n2",
+      "category": "科技",
+      "tag": "苹果生态",
+      "hot": false,
+      "title": "macOS 桌面自动化生态升温：本地工具与菜单栏 Agent 成为开发者新宠",
+      "summary": "越来越多独立开发者将日常监控、日报汇总从浏览器标签页迁回桌面与通知中心，以减少上下文切换。",
+      "bullets": [
+        "本地 JSON + 轻量渲染层成为低功耗常驻主流范式",
+        "隐私敏感型工作流更偏好纯本地运行脚本"
+      ],
+      "source": "MacStories",
+      "time": "06:50",
+      "url": "https://www.macstories.net/"
+    },
+    {
+      "id": "n3",
+      "category": "财经",
+      "tag": "算力基建",
+      "hot": false,
+      "title": "云厂商 Q4 资本开支结构拐点：推理算力采购占比首次超过训练集群",
+      "summary": "头部云平台财报显示，实时 Agent 与代码辅助带来持续高并发调用，单位推理成本与能耗比成为核心竞争指标。",
+      "bullets": [
+        "推理专用芯片订单同比增长 68%",
+        "行业普遍下调标准 API 百万 Token 定价"
+      ],
+      "source": "Financial Times",
+      "time": "06:15",
+      "url": "https://www.ft.com/"
+    },
+    {
+      "id": "n4",
+      "category": "AI",
+      "tag": "开发工具",
+      "hot": false,
+      "title": "评测基准转向长程任务：单轮代码补全准确率已接近饱和",
+      "summary": "多家研究机构联合推出跨仓库重构与长期维护评测集，重点考察 Agent 的工具调用稳定性与自我纠错能力。",
+      "bullets": [
+        "引入真实 CI 回归与多文件依赖约束",
+        "强调低 Token 消耗下的任务完成率"
+      ],
+      "source": "arXiv CS.SE",
+      "time": "05:40",
+      "url": "https://arxiv.org/list/cs.SE/recent"
+    },
+    {
+      "id": "n5",
+      "category": "产品",
+      "tag": "设计趋势",
+      "hot": false,
+      "title": "极简信息流回归：阅读类产品重新采用「晨报版」定时推送机制",
+      "summary": "为对抗无限滚动带来的信息焦虑，越来越多资讯工具改回每日 1-2 次定版打包，配合 AI 提炼三行核心结论。",
+      "bullets": [
+        "用户平均每日打开频次降低，但完读率提升 2.3 倍",
+        "可扫读的卡片排版显著提高早间信息吸收效率"
+      ],
+      "source": "The Verge",
+      "time": "04:55",
+      "url": "https://www.theverge.com/"
+    }
+  ]
+}
