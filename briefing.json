@@ -1,83 +1,85 @@
 {
-  "edition": "早报 · Vol. 142",
+  "edition": "每日简报",
   "date": "2026-12-14",
   "weekday": "星期一",
-  "updatedAt": "08:28",
-  "headlineSummary": "DeepSeek 更新开放权重模型，重点缩短多步骤任务的等待时间；Google 公布企业代理落地案例，把数据汇总和财务计算分开。另关注加拿大 AI 素养课程与 Anthropic 的限售股解禁。",
+  "updatedAt": "00:59",
+  "headlineSummary": "AI：Claude Design 独立站到达原定关闭日；Google 发布 Gemini 企业案例。OpenAI 未核实当日重要更新，Meta 未核实 Muse 免费额度或视频功能新变化；X 覆盖受限。宽禁带：GaN–GaN 键合界面正式论文；国内和凝聚态没有核实到符合门槛的新进展。",
   "metrics": [
     {
       "label": "精选条目",
-      "value": "4"
+      "value": "3"
     },
     {
-      "label": "一手信源",
-      "value": "3"
+      "label": "简报板块",
+      "value": "2"
     },
     {
       "label": "预计阅读",
       "value": "2 min"
     }
   ],
-  "items": [
+  "sections": [
     {
-      "id": "n1",
-      "category": "AI",
-      "tag": "开放权重",
-      "hot": true,
-      "title": "DeepSeek 发布 V4.1 Flash 1214，减少工具调用等待",
-      "summary": "DeepSeek 公布新版模型权重。官方称，新版在输出长度接近的情况下，通过并行调用工具减少往返次数，缩短整项任务耗时。",
-      "bullets": [
-        "新版权重采用 MIT 许可证。",
-        "速度与能力提升来自厂商评测，不等于所有任务都能获得同样收益。"
-      ],
-      "source": "DeepSeek 官方模型卡",
-      "time": "今日",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      "title": "AI 动态",
+      "summary": "Anthropic：Claude Design 独立站到达计划关闭日。Google：公开 Gemini 企业案例。OpenAI：未核实当日重要新更新。Meta：未核实 Muse 免费额度或视频功能有新变化。X 部分覆盖受限，未纳入无法查证的帖子。",
+      "itemIds": [
+        "ai-1",
+        "ai-2"
+      ]
     },
     {
-      "id": "n2",
-      "category": "产品",
-      "tag": "企业代理",
-      "hot": false,
-      "title": "Google Cloud 公布 Gemini 代理的项目管理案例",
-      "summary": "Pyl.Tech 接入报价、人员排期和工时等系统，让 Gemini 代理发现预算偏差；具体财务计算仍交给 BigQuery 和 Python。",
+      "title": "宽禁带半导体",
+      "summary": "国际：美国团队发表 GaN–GaN 键合界面论文。国内：未核实当日达到门槛的一手进展。凝聚态：没有选入达到重大突破门槛的工作。",
+      "itemIds": [
+        "wbg-1"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ai-1",
+      "category": "AI 动态",
+      "tag": "Anthropic",
+      "hot": true,
+      "title": "Claude Design 独立站到达原定关闭日",
+      "summary": "Anthropic 此前公告：独立站 claude.ai/design 的关闭日期为 12 月 14 日；Design 已并入 Claude，所有套餐均可使用。",
       "bullets": [
-        "案例报告工程负责人每周少花约 8 小时做人工跟踪。",
-        "这是单家公司的自报结果，不能视为通用收益。"
+        "12 月 1 日公告；12 月 14 日是计划关闭日期，不是新功能上线日。官方未给出关闭时刻，本期未验证实际关闭状态。",
+        "设计系统可迁移；独立站里的旧聊天和评论不会随之迁移。未核实 Claude Pro 额度或重置规则有新的调整。"
       ],
-      "source": "Google Cloud 官方博客",
-      "time": "今日",
+      "source": "官网 · Anthropic 更新日志",
+      "time": "12 月 14 日（官方日期，时刻未公布）",
+      "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+    },
+    {
+      "id": "ai-2",
+      "category": "AI 动态",
+      "tag": "Google",
+      "hot": false,
+      "title": "Google Cloud 公布 Gemini 代理的企业项目管理案例",
+      "summary": "Pyl.Tech 用 Gemini 代理汇总报价、人员排期和工时等数据，发现预算偏差；财务计算仍由 BigQuery 和 Python 执行。",
+      "bullets": [
+        "企业自述工程负责人每周节省约 8 小时人工跟踪；没有独立对照。",
+        "这是 12 月 14 日发布的客户案例，不是 Gemini 模型、视频功能或套餐额度更新。"
+      ],
+      "source": "官网 · Google Cloud 博客",
+      "time": "12 月 14 日（来源仅给日期）",
       "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent"
     },
     {
-      "id": "n3",
-      "category": "财经",
-      "tag": "限售解禁",
-      "hot": false,
-      "title": "Anthropic 最多约 3.03 亿股本周解除限售",
-      "summary": "路透社援引公司文件及 LSEG 数据报道，这批股票将在 12 月 15 日具备出售资格，约占已发行股份的 2.2%。",
+      "id": "wbg-1",
+      "category": "宽禁带半导体",
+      "tag": "国际·GaN",
+      "hot": true,
+      "title": "直接键合 GaN–GaN 界面实现低阻欧姆导通",
+      "summary": "Melkun 等（北卡罗来纳州立大学等，美国）用晶体异质集成（CHI）直接键合 n 型 GaN。《Applied Physics Letters》于 12 月 14 日正式发表。",
       "bullets": [
-        "解除限售不等于这些股份会立即卖出。",
-        "其他限售安排还将分批到期。"
+        "在加热、加压及提供 V 族过压的键合条件下，Ga–Ga 与 Ga–N 两种界面极性的比电阻分别为 1×10⁻⁴ 和 4×10⁻⁵ Ω·cm²；同一研究内后者低约 2.5 倍。",
+        "比较的是键合界面，不是器件导通电阻或耐压纪录。未核实完整测量条件或独立行业纪录，不作横向排名。"
       ],
-      "source": "路透社",
-      "time": "今日",
-      "url": "https://www.reuters.com/business/wall-street-bullish-anthropic-analysts-initiate-coverage-after-ipo-2026-12-14/"
-    },
-    {
-      "id": "n4",
-      "category": "政策",
-      "tag": "AI素养",
-      "hot": false,
-      "title": "加拿大安排今日发布面向公众的 AI 素养课程",
-      "summary": "加拿大创新、科学与经济发展部预告，将在多伦多公布「AI for All: Essentials for Canadians」，作为全国 AI 素养计划的一部分。",
-      "bullets": [
-        "官方预告的发布会时间是当地 12 月 14 日 10:30。",
-        "这是公众教育项目，不是新模型发布。"
-      ],
-      "source": "加拿大创新、科学与经济发展部",
-      "time": "今日",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-advances-ai-literacy-for-canadians.html"
+      "source": "同行评审正式发表 · Applied Physics Letters",
+      "time": "12 月 14 日（来源仅给日期）",
+      "url": "https://doi.org/10.1063/5.0359992"
     }
   ]
 }
