@@ -2,88 +2,82 @@
   "edition": "早报 · Vol. 142",
   "date": "2026-12-14",
   "weekday": "星期一",
-  "updatedAt": "08:00",
-  "headlineSummary": "今日主线：多模态端侧推理成本再降 40%，苹果与开源社区同步推进本地 Agent 生态；全球芯片资本开支转向推理集群。",
+  "updatedAt": "08:28",
+  "headlineSummary": "DeepSeek 更新开放权重模型，重点缩短多步骤任务的等待时间；Google 公布企业代理落地案例，把数据汇总和财务计算分开。另关注加拿大 AI 素养课程与 Anthropic 的限售股解禁。",
   "metrics": [
-    { "label": "已扫描信源", "value": "48" },
-    { "label": "精选条目", "value": "5" },
-    { "label": "预计阅读", "value": "2 min" }
+    {
+      "label": "精选条目",
+      "value": "4"
+    },
+    {
+      "label": "一手信源",
+      "value": "3"
+    },
+    {
+      "label": "预计阅读",
+      "value": "2 min"
+    }
   ],
   "items": [
     {
       "id": "n1",
       "category": "AI",
-      "tag": "焦点",
+      "tag": "开放权重",
       "hot": true,
-      "title": "新一代开源端侧模型发布：16GB 内存 Mac 可流畅跑 32B 量化版",
-      "summary": "新架构通过稀疏注意力与 KV Cache 压缩，在 Apple Silicon 上实现 42 tokens/s 生成速度，长上下文内存占用下降近一半。",
+      "title": "DeepSeek 发布 V4.1 Flash 1214，减少工具调用等待",
+      "summary": "DeepSeek 公布新版模型权重。官方称，新版在输出长度接近的情况下，通过并行调用工具减少往返次数，缩短整项任务耗时。",
       "bullets": [
-        "128K 上下文下首字延迟控制在 1.2 秒以内",
-        "已同步提供 MLX 与 llama.cpp 原生权重"
+        "新版权重采用 MIT 许可证。",
+        "速度与能力提升来自厂商评测，不等于所有任务都能获得同样收益。"
       ],
-      "source": "Hacker News",
-      "time": "07:25",
-      "url": "https://news.ycombinator.com/"
+      "source": "DeepSeek 官方模型卡",
+      "time": "今日",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
       "id": "n2",
-      "category": "科技",
-      "tag": "苹果生态",
+      "category": "产品",
+      "tag": "企业代理",
       "hot": false,
-      "title": "macOS 桌面自动化生态升温：本地工具与菜单栏 Agent 成为开发者新宠",
-      "summary": "越来越多独立开发者将日常监控、日报汇总从浏览器标签页迁回桌面与通知中心，以减少上下文切换。",
+      "title": "Google Cloud 公布 Gemini 代理的项目管理案例",
+      "summary": "Pyl.Tech 接入报价、人员排期和工时等系统，让 Gemini 代理发现预算偏差；具体财务计算仍交给 BigQuery 和 Python。",
       "bullets": [
-        "本地 JSON + 轻量渲染层成为低功耗常驻主流范式",
-        "隐私敏感型工作流更偏好纯本地运行脚本"
+        "案例报告工程负责人每周少花约 8 小时做人工跟踪。",
+        "这是单家公司的自报结果，不能视为通用收益。"
       ],
-      "source": "MacStories",
-      "time": "06:50",
-      "url": "https://www.macstories.net/"
+      "source": "Google Cloud 官方博客",
+      "time": "今日",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent"
     },
     {
       "id": "n3",
       "category": "财经",
-      "tag": "算力基建",
+      "tag": "限售解禁",
       "hot": false,
-      "title": "云厂商 Q4 资本开支结构拐点：推理算力采购占比首次超过训练集群",
-      "summary": "头部云平台财报显示，实时 Agent 与代码辅助带来持续高并发调用，单位推理成本与能耗比成为核心竞争指标。",
+      "title": "Anthropic 最多约 3.03 亿股本周解除限售",
+      "summary": "路透社援引公司文件及 LSEG 数据报道，这批股票将在 12 月 15 日具备出售资格，约占已发行股份的 2.2%。",
       "bullets": [
-        "推理专用芯片订单同比增长 68%",
-        "行业普遍下调标准 API 百万 Token 定价"
+        "解除限售不等于这些股份会立即卖出。",
+        "其他限售安排还将分批到期。"
       ],
-      "source": "Financial Times",
-      "time": "06:15",
-      "url": "https://www.ft.com/"
+      "source": "路透社",
+      "time": "今日",
+      "url": "https://www.reuters.com/business/wall-street-bullish-anthropic-analysts-initiate-coverage-after-ipo-2026-12-14/"
     },
     {
       "id": "n4",
-      "category": "AI",
-      "tag": "开发工具",
+      "category": "政策",
+      "tag": "AI素养",
       "hot": false,
-      "title": "评测基准转向长程任务：单轮代码补全准确率已接近饱和",
-      "summary": "多家研究机构联合推出跨仓库重构与长期维护评测集，重点考察 Agent 的工具调用稳定性与自我纠错能力。",
+      "title": "加拿大安排今日发布面向公众的 AI 素养课程",
+      "summary": "加拿大创新、科学与经济发展部预告，将在多伦多公布「AI for All: Essentials for Canadians」，作为全国 AI 素养计划的一部分。",
       "bullets": [
-        "引入真实 CI 回归与多文件依赖约束",
-        "强调低 Token 消耗下的任务完成率"
+        "官方预告的发布会时间是当地 12 月 14 日 10:30。",
+        "这是公众教育项目，不是新模型发布。"
       ],
-      "source": "arXiv CS.SE",
-      "time": "05:40",
-      "url": "https://arxiv.org/list/cs.SE/recent"
-    },
-    {
-      "id": "n5",
-      "category": "产品",
-      "tag": "设计趋势",
-      "hot": false,
-      "title": "极简信息流回归：阅读类产品重新采用「晨报版」定时推送机制",
-      "summary": "为对抗无限滚动带来的信息焦虑，越来越多资讯工具改回每日 1-2 次定版打包，配合 AI 提炼三行核心结论。",
-      "bullets": [
-        "用户平均每日打开频次降低，但完读率提升 2.3 倍",
-        "可扫读的卡片排版显著提高早间信息吸收效率"
-      ],
-      "source": "The Verge",
-      "time": "04:55",
-      "url": "https://www.theverge.com/"
+      "source": "加拿大创新、科学与经济发展部",
+      "time": "今日",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-advances-ai-literacy-for-canadians.html"
     }
   ]
 }
