@@ -1,0 +1,85 @@
+{
+  "edition": "每日简报",
+  "date": "2026-12-14",
+  "weekday": "星期一",
+  "updatedAt": "00:59",
+  "headlineSummary": "AI：Claude Design 独立站到达原定关闭日；Google 发布 Gemini 企业案例。OpenAI 未核实当日重要更新，Meta 未核实 Muse 免费额度或视频功能新变化；X 覆盖受限。宽禁带：GaN–GaN 键合界面正式论文；国内和凝聚态没有核实到符合门槛的新进展。",
+  "metrics": [
+    {
+      "label": "精选条目",
+      "value": "3"
+    },
+    {
+      "label": "简报板块",
+      "value": "2"
+    },
+    {
+      "label": "预计阅读",
+      "value": "2 min"
+    }
+  ],
+  "sections": [
+    {
+      "title": "AI 动态",
+      "summary": "Anthropic：Claude Design 独立站到达计划关闭日。Google：公开 Gemini 企业案例。OpenAI：未核实当日重要新更新。Meta：未核实 Muse 免费额度或视频功能有新变化。X 部分覆盖受限，未纳入无法查证的帖子。",
+      "itemIds": [
+        "ai-1",
+        "ai-2"
+      ]
+    },
+    {
+      "title": "宽禁带半导体",
+      "summary": "国际：美国团队发表 GaN–GaN 键合界面论文。国内：未核实当日达到门槛的一手进展。凝聚态：没有选入达到重大突破门槛的工作。",
+      "itemIds": [
+        "wbg-1"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ai-1",
+      "category": "AI 动态",
+      "tag": "Anthropic",
+      "hot": true,
+      "title": "Claude Design 独立站到达原定关闭日",
+      "summary": "Anthropic 此前公告：独立站 claude.ai/design 的关闭日期为 12 月 14 日；Design 已并入 Claude，所有套餐均可使用。",
+      "bullets": [
+        "12 月 1 日公告；12 月 14 日是计划关闭日期，不是新功能上线日。官方未给出关闭时刻，本期未验证实际关闭状态。",
+        "设计系统可迁移；独立站里的旧聊天和评论不会随之迁移。未核实 Claude Pro 额度或重置规则有新的调整。"
+      ],
+      "source": "官网 · Anthropic 更新日志",
+      "time": "12 月 14 日（官方日期，时刻未公布）",
+      "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+    },
+    {
+      "id": "ai-2",
+      "category": "AI 动态",
+      "tag": "Google",
+      "hot": false,
+      "title": "Google Cloud 公布 Gemini 代理的企业项目管理案例",
+      "summary": "Pyl.Tech 用 Gemini 代理汇总报价、人员排期和工时等数据，发现预算偏差；财务计算仍由 BigQuery 和 Python 执行。",
+      "bullets": [
+        "企业自述工程负责人每周节省约 8 小时人工跟踪；没有独立对照。",
+        "这是 12 月 14 日发布的客户案例，不是 Gemini 模型、视频功能或套餐额度更新。"
+      ],
+      "source": "官网 · Google Cloud 博客",
+      "time": "12 月 14 日（来源仅给日期）",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent"
+    },
+    {
+      "id": "wbg-1",
+      "category": "宽禁带半导体",
+      "tag": "国际·GaN",
+      "hot": true,
+      "title": "直接键合 GaN–GaN 界面实现低阻欧姆导通",
+      "summary": "Melkun 等（北卡罗来纳州立大学等，美国）用晶体异质集成（CHI）直接键合 n 型 GaN。《Applied Physics Letters》于 12 月 14 日正式发表。",
+      "bullets": [
+        "在加热、加压及提供 V 族过压的键合条件下，Ga–Ga 与 Ga–N 两种界面极性的比电阻分别为 1×10⁻⁴ 和 4×10⁻⁵ Ω·cm²；同一研究内后者低约 2.5 倍。",
+        "比较的是键合界面，不是器件导通电阻或耐压纪录。未核实完整测量条件或独立行业纪录，不作横向排名。"
+      ],
+      "source": "同行评审正式发表 · Applied Physics Letters",
+      "time": "12 月 14 日（来源仅给日期）",
+      "url": "https://doi.org/10.1063/5.0359992"
+    }
+  ]
+}
