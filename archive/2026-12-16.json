@@ -1,0 +1,182 @@
+{
+  "edition": "每日简报",
+  "archiveId": "2026-12-16",
+  "date": "2026-12-16",
+  "weekday": "星期三",
+  "updatedAt": "08:00",
+  "headlineSummary": "OpenAI 向 Plus 逐步推出 Dot 邮箱；Claude Code 开始测试双向语音；Google Flow 和爱诗科技分别更新视频生成，Google 也发布 Lyria 4。Meta 未核实 Muse 免费版、视频功能或额度有新的变动；X 原帖覆盖受限。IEDM 的西电、EPFL、imec 与 CEA‑Leti 带来新一批 GaN 射频与集成结果。",
+  "metrics": [
+    {
+      "label": "精选条目",
+      "value": "9"
+    },
+    {
+      "label": "简报板块",
+      "value": "2"
+    },
+    {
+      "label": "预计阅读",
+      "value": "4 min"
+    }
+  ],
+  "sections": [
+    {
+      "title": "AI 动态",
+      "summary": "Claude Pro 可试用 Claude Code 双向语音 Beta。创作方面，Google Flow 的 60 秒指多镜头成片，PixVerse V7 测试的是单次连续音视频生成。Meta 未核实有新的 Muse 免费版、视频或额度变化；部分官方及个人 X 原帖不可读，不能据此断定没有发布。",
+      "itemIds": [
+        "20261216-openai",
+        "20261216-claude",
+        "20261216-flow",
+        "20261216-lyria",
+        "20261216-pixverse"
+      ]
+    },
+    {
+      "title": "宽禁带半导体",
+      "summary": "国内：西电联合企业与香港大学报告 GaN-on-SiC 输出及电流崩塌。国际：AlScN/GaN D 波段、硅基 GaN 连续波和 GaN–BiCMOS 混合键合。各项条件不同，不按 W/mm 横向排榜；凝聚态无达到重大突破门槛的条目。",
+      "itemIds": [
+        "20261216-xidian",
+        "20261216-alscn",
+        "20261216-imec",
+        "20261216-leti"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "20261216-openai",
+      "category": "AI 动态",
+      "tag": "OpenAI",
+      "title": "Dot 邮箱开始向 ChatGPT Plus 推出",
+      "summary": "有资格的 Plus 用户可领取 Dot 专属邮箱，从自己的收件箱转发邮件、附件或交办任务，不必先连接自己的邮箱。",
+      "bullets": [
+        "这是逐步开放，不代表所有 Plus 账号已开通。",
+        "同一更新日志也宣布改进「朗读」声音。旧声音可在网页设置中暂时切回；官方计划 2027 年 1 月 5 日移除旧版选项。朗读不等于 GPT‑6.3 Astra 原生输出音频。"
+      ],
+      "source": "官网 · OpenAI 更新日志",
+      "time": "12 月 15 日（公告日期，未给时刻）",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#december-15-2026",
+      "hot": true
+    },
+    {
+      "id": "20261216-claude",
+      "category": "AI 动态",
+      "tag": "Anthropic",
+      "title": "Claude Code 网页和桌面版推出双向语音测试",
+      "summary": "Pro、Max、Ultra 和 Team 可在 Claude Code 会话内点选「Talk to Claude」，边说需求边听 Claude 汇报。",
+      "bullets": [
+        "云端和本地会话均支持；公告指网页与桌面，不等于终端 CLI 已开放同一功能。",
+        "这条公告没有宣布 Claude Pro 额度或重置规则调整。"
+      ],
+      "source": "官网 · Anthropic 更新日志",
+      "time": "12 月 15 日（公告日期，未给时刻）",
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+      "hot": true
+    },
+    {
+      "id": "20261216-flow",
+      "category": "AI 动态",
+      "tag": "Google",
+      "title": "Google Flow 可以在同一对话中制作最长 60 秒的多镜头视频",
+      "summary": "改版后的 Flow agent 可列分镜、生成画面、配旁白和音乐，并单独修改某个镜头。桌面网页版向符合条件的 Google AI Ultra 用户开放早期体验。",
+      "bullets": [
+        "预览期间，分镜规划和代码执行不额外收费；生成图片与视频仍扣标准 Flow credits。",
+        "60 秒指完整多镜头作品，不等于单次视频模型生成一个 60 秒长镜头。"
+      ],
+      "source": "官网 · Google Blog",
+      "time": "12 月 15 日（公告日期，未给时刻）",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "hot": true
+    },
+    {
+      "id": "20261216-lyria",
+      "category": "AI 动态",
+      "tag": "Google",
+      "title": "Lyria 4 发布：可用录音编曲，也可只重做一段",
+      "summary": "Google 的新音乐模型可按段落规划歌曲，并修改指定片段或替换分轨。开始在 Flow Music、Google AI Studio 和 Gemini API 等渠道推出。",
+      "bullets": [
+        "Gemini app 先向符合条件的 AI Ultra 用户提供早期预览，暂不具备全套编辑能力；Gemini for business 走私有预览。",
+        "Gemini API 目前只支持上传器乐音频，人声输入依渠道和地区而异。"
+      ],
+      "source": "官网 · Google DeepMind",
+      "time": "12 月 15 日（公告日期，未给时刻）",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "hot": false
+    },
+    {
+      "id": "20261216-pixverse",
+      "category": "AI 动态",
+      "tag": "国内 AI",
+      "title": "爱诗科技发布 PixVerse V7，测试单次生成最长 60 秒有声视频",
+      "summary": "PixVerse V7 已在网页、手机应用及 API 平台推出，最长 60 秒的连续视频带原生音频，属于 Beta；官方规格最高为 2K。",
+      "bullets": [
+        "阿里云百炼同日列出文生、图生和参考素材生视频三个 V7 模型。",
+        "60 秒是官方能力上限，不代表每种输入组合或套餐都可免费使用。"
+      ],
+      "source": "官网 · PixVerse 发布公告",
+      "time": "12 月 15 日（公告日期，未给时刻）",
+      "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "hot": true
+    },
+    {
+      "id": "20261216-xidian",
+      "category": "宽禁带半导体",
+      "tag": "国内·GaN",
+      "title": "西电团队在 10 GHz 实现 59.8 W/mm 的 GaN 射频输出",
+      "summary": "西安电子科技大学、Dynax Semiconductor 与香港大学在 IEDM 19‑7 报告 GaN-on-SiC HEMT 的结果，峰值功率附加效率（PAE）为 50.7%。",
+      "bullets": [
+        "研究采用较厚的 AlN 缓冲层和多层 SiN 钝化，试图抑制缓冲层与表面陷阱。",
+        "会议摘要中，200 nm 缓冲层的电流崩塌率在静态漏压 40 V 时 >15%，350 nm 样品在 80 V 时为 9.6%；偏压条件不同，不能当成同偏压的定量改善幅度。"
+      ],
+      "source": "会议摘要 · IEEE IEDM 19‑7",
+      "time": "12 月 16 日 03:35（北京时间，会议排程）",
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=69",
+      "hot": true
+    },
+    {
+      "id": "20261216-alscn",
+      "category": "宽禁带半导体",
+      "tag": "国际·AlScN",
+      "title": "EPFL 与 Fraunhofer 展示 D 波段 AlScN/GaN HEMT",
+      "summary": "在 IEDM 19‑4，团队报告 MOCVD 生长器件的负载牵引测量：120 GHz 时为 1.1 W/mm、PAE 22%；另用输出功率优化偏置达到 1.46 W/mm。",
+      "bullets": [
+        "160 GHz 时摘要分别报告最高输出 1.02 W/mm 和 PAE 18.9%；未据摘要强行认定二者为同一偏置点。",
+        "这是射频大信号结果，不是 AlScN 铁电开关或长期可靠性验证。"
+      ],
+      "source": "会议摘要 · IEEE IEDM 19‑4",
+      "time": "12 月 16 日 02:20（北京时间，会议排程）",
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=69",
+      "hot": true
+    },
+    {
+      "id": "20261216-imec",
+      "category": "宽禁带半导体",
+      "tag": "国际·GaN",
+      "title": "imec 的 200 mm 硅基 GaN 在 13 GHz 达到 5.9 W/mm",
+      "summary": "IEDM 19‑1：28 V、总栅宽 300 μm 的器件在连续波条件下输出 5.9 W/mm，功率附加效率 46.5%。",
+      "bullets": [
+        "机构把结果归于场板设计、钝化及互连优化；会议摘要未提供足以判断寿命的完整可靠性数据。",
+        "这是硅基、13 GHz、28 V 连续波基准，不能与不同衬底、偏置和频率的 GaN 结果直接排名。"
+      ],
+      "source": "会议摘要 + 机构发布 · IEEE IEDM 19‑1 / imec",
+      "time": "12 月 16 日 01:05（北京时间，会议排程）",
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=68",
+      "hot": false
+    },
+    {
+      "id": "20261216-leti",
+      "category": "宽禁带半导体",
+      "tag": "国际·键合",
+      "title": "CEA‑Leti 将有源 GaN 射频芯片混合键合到 300 mm BiCMOS 晶圆",
+      "summary": "机构新闻稿对应 IEDM 30‑3：逐颗键合带射频功能的 GaN 裸片，合作方为 STMicroelectronics；报告 28 GHz 下功率放大器输出 4.69 W/mm。",
+      "bullets": [
+        "底部是 55 nm BiCMOS 工艺的后道金属测试晶圆，不是完整的 GaN 与 CMOS 系统级量产演示。",
+        "它研究有源器件和异质互连，与此前报道的 n-GaN/GaN 直接键合界面低阻论文并非同一事件。"
+      ],
+      "source": "机构新闻稿（对应 IEEE IEDM 30‑3）",
+      "time": "12 月 15 日（网页发布日期，未给时刻）",
+      "url": "https://www.cea.fr/cea-tech/leti/english/Pages/What%27s-On/Press%20release/PR_HybridBondingST.aspx",
+      "hot": false
+    }
+  ]
+}
