@@ -1,0 +1,178 @@
+{
+  "edition": "每日简报",
+  "archiveId": "2026-12-17",
+  "date": "2026-12-17",
+  "weekday": "星期四",
+  "updatedAt": "08:02",
+  "headlineSummary": "Meta 发布可生成 30 秒有声片段的 Muse Video 2，免费版额度尚不明确；字节推出 Seedance 2.6。OpenAI 细化 Plus 与 Pro 的共享额度窗口，未核实额外重置。Claude Science 迁入 Claude，Gemini 智能体扩大 Workspace 开放。IEDM 报告金刚石与 Ga₂O₃ 射频结果，Nature 三篇论文报告超高压下接近 270 K 的超导转变起始。",
+  "metrics": [
+    {
+      "label": "精选条目",
+      "value": "9"
+    },
+    {
+      "label": "简报板块",
+      "value": "2"
+    },
+    {
+      "label": "预计阅读",
+      "value": "4 min"
+    }
+  ],
+  "sections": [
+    {
+      "title": "AI 动态",
+      "summary": "Muse 的 30 秒是单段上限；不等于免费版已开放。Seedance 2.6 已发布，API 尚待上线。对 Plus，仍须同时看 5 小时与周额度。X 原帖覆盖受限，已用公开镜像抽查 Tibo 等公开帖。",
+      "itemIds": [
+        "20261217-meta",
+        "20261217-openai",
+        "20261217-claude",
+        "20261217-google",
+        "20261217-seedance"
+      ]
+    },
+    {
+      "title": "宽禁带半导体",
+      "summary": "国内：Ga₂O₃/金刚石异质集成及金刚石单片功放。国际：康奈尔 GaN/AlN p 型器件实现 C 波段放大。凝聚态：镧–钪氢化物的约 270 K 为超高压下的转变起始，不是零电阻温度。",
+      "itemIds": [
+        "20261217-ga2o3",
+        "20261217-diamond",
+        "20261217-ganp",
+        "20261217-hydride"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "20261217-meta",
+      "category": "AI 动态",
+      "tag": "Meta",
+      "title": "Muse Video 2 发布：单段最长 30 秒，声音与画面同步",
+      "summary": "Muse 同时引入 Muse Image 2；较长视频由多段镜头拼接，不是单段上限提高。官方公告未明确 Muse 消费者免费版的开放范围、次数或重置规则。",
+      "bullets": [
+        "可用图片起稿、以图或视频作参考，也可延长现有片段。Muse Code 1.5.0 同样接入这两款模型。",
+        "Meta Model API 的按量价：Video 2 输出每秒 0.08 美元，若有输入视频也按每秒 0.08 美元计费；同期声和参考图片包含在视频价格内。Image 2 为每张 0.01 美元。这不是消费者免费版价格。"
+      ],
+      "source": "官网 · Meta Newsroom、Model API 定价、Muse Code 更新日志",
+      "time": "12 月 16 日（来源日期，未注明时刻）",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "hot": true
+    },
+    {
+      "id": "20261217-openai",
+      "category": "AI 动态",
+      "tag": "OpenAI",
+      "title": "共享额度细则：Pro 仅周额度，Plus 仍有两个窗口",
+      "summary": "OpenAI 帮助中心进一步说明：合并后的 Plus 需要同时有 5 小时和每周剩余额度；Pro 100、200、500 只有每周窗口。",
+      "bullets": [
+        "5 小时窗口刷新不会补回 Plus 的周额度；本期未核实有额外全局重置或新赠送重置卡。",
+        "直接打开 X 失败。通过公开镜像查阅 Tibo（@thsottiaux）近期公开帖与回复，未见可核实的新重置公告；社区反馈不等于官方确认。"
+      ],
+      "source": "官网 · OpenAI 帮助中心",
+      "time": "截至北京时间 12 月 17 日早间核对",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
+      "hot": true
+    },
+    {
+      "id": "20261217-claude",
+      "category": "AI 动态",
+      "tag": "Anthropic",
+      "title": "Claude Science 独立应用到达原定迁移节点",
+      "summary": "Claude Science Beta 转到 Claude 网页和桌面版，以插件提供；Pro、Max、Ultra 先分批开放，获资格的 Team 和 Enterprise 已可由管理员启用。",
+      "bullets": [
+        "官方给现有独立版用户的使用期限为 12 月 16 日；Enterprise 的原定期限为 2027 年 1 月 8 日。未给具体停用时刻，本期未实测停用。",
+        "独立应用里的聊天、项目和产物不会自动迁入。此公告未宣布 Claude Pro 涨价或额度改动。"
+      ],
+      "source": "官网 · Claude 更新日志",
+      "time": "12 月 16 日（公告所列迁移节点）",
+      "url": "https://claude.com/changelog/claude-science-moving-into-claude"
+    },
+    {
+      "id": "20261217-google",
+      "category": "AI 动态",
+      "tag": "Google",
+      "title": "Gemini 智能体开始向既有 Workspace Business 客户分批开放",
+      "summary": "适用符合条件的 Starter、Standard、Plus；既有线上自助购买客户要由超级管理员开启，逐步扩展至 2027 年 1 月。",
+      "bullets": [
+        "这是组织 Workspace 账户的更新，不代表个人 Google AI Pro 或免费账户同步开放。",
+        "管理员启用后，用户可从 Google 应用菜单进入；原有经典 Gemini 聊天和 Gems 仍可访问。"
+      ],
+      "source": "官网 · Google Workspace Updates",
+      "time": "12 月 16 日（来源日期，未注明时刻）",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+    },
+    {
+      "id": "20261217-seedance",
+      "category": "AI 动态",
+      "tag": "国内 AI",
+      "title": "字节跳动发布 Seedance 2.6 旗舰版和 Flash 版",
+      "summary": "火山引擎在 FORCE 大会发布新一代视频生成模型，重点改进参考素材控制、视频编辑和延长。",
+      "bullets": [
+        "会上同时预览可交互世界模型 Seed-World 1.0，并发布 Seed3D 3.0。演示不是全面开放。",
+        "Seedance 2.6 API 仍为近期上线，未核实正式定价或精确开放时间。"
+      ],
+      "source": "火山引擎官方公众号 · FORCE 大会；API 进度据现场报道",
+      "time": "北京时间 12 月 16 日 14:20（官方文章）",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzU1NzI5NQ==&mid=2247547408&idx=1&sn=5ed29b696fb7af8a67dcb863fc06c198",
+      "hot": true
+    },
+    {
+      "id": "20261217-ga2o3",
+      "category": "宽禁带半导体",
+      "tag": "国内·射频",
+      "title": "西电等在金刚石上集成 Ga₂O₃：10 GHz 输出 4.1 W/mm",
+      "summary": "西电、武汉大学和香港大学以剥离薄层直接键合 Ga₂O₃ 与金刚石，去掉常见的非晶中间层。",
+      "bullets": [
+        "摘要报告 10 GHz 输出 4.1 W/mm、PAE 25.8%，热阻 1.7 mm·K/W；顶栅漏极电流密度 1.25 A/mm。",
+        "摘要未逐项列出温度、偏置及热阻提取条件；与其他衬底比较需要相同测量定义。"
+      ],
+      "source": "IEEE IEDM 2026 · 会议摘要，时刻为议程安排 30-8",
+      "time": "北京时间 12 月 17 日 04:25（议程）",
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=96",
+      "hot": true
+    },
+    {
+      "id": "20261217-diamond",
+      "category": "宽禁带半导体",
+      "tag": "国内·金刚石",
+      "title": "南京团队报告金刚石单片射频功放输出 3.6 W",
+      "summary": "南京电子器件研究所等报告集成片上匹配网络的金刚石单片微波集成功放，以及独立的多指功率 MOSFET。",
+      "bullets": [
+        "独立 MOSFET 报告 11.1 W 输出、可工作至 250 °C；片上电感和电容也报告可在 250 °C 工作。",
+        "3.6 W 是单片功放的结果；摘要未说明它或 11.1 W 峰值是否在 250 °C 测得，也未列测量频率和偏置，不把两组数字合并。"
+      ],
+      "source": "IEEE IEDM 2026 · 会议摘要，时刻为议程安排 30-7",
+      "time": "北京时间 12 月 17 日 04:00（议程）",
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=96"
+    },
+    {
+      "id": "20261217-ganp",
+      "category": "宽禁带半导体",
+      "tag": "国际·GaN",
+      "title": "康奈尔 GaN/AlN p 型晶体管实现 C 波段功率放大",
+      "summary": "以单晶 AlN 为衬底，利用异质结的极化二维空穴气，在会议摘要中报告首个此类 p 型器件的大信号射频放大。",
+      "bullets": [
+        "室温导通电流超过 1 A/mm，fT/fmax 为 25/45 GHz；77 K 超过 2 A/mm，fT/fmax 为 36/82 GHz。",
+        "摘要未给射频输出功率、增益和偏置，不把截止频率当成大信号放大频率。"
+      ],
+      "source": "IEEE IEDM 2026 · 会议摘要，时刻为议程安排 30-6",
+      "time": "北京时间 12 月 17 日 03:35（议程）",
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=96"
+    },
+    {
+      "id": "20261217-hydride",
+      "category": "宽禁带半导体",
+      "tag": "凝聚态",
+      "title": "三篇 Nature 论文报告镧–钪氢化物在约 270 K 开始超导转变",
+      "summary": "中国和德国等团队的高压实验显示，La–Sc–H 的电阻转变起始温度可接近或高于 270 K；这不是 270 K 零电阻，更不是常压超导。",
+      "bullets": [
+        "Wu 等在 187–272 GPa 范围报告起始温度可超过 270 K，最高零电阻温度约 236 K。Du 等报告起始 258–267 K，零电阻最高 243 K。",
+        "论文之间的样品、压力与温度判据不同；应区分起始、零电阻和磁学证据，不据此断言常压可用。另两篇 DOI：10.1038/s41586-026-11437-z、10.1038/s41586-026-11438-y。"
+      ],
+      "source": "Nature · 三篇同行评审论文",
+      "time": "12 月 16 日（来源日期，未注明时刻）",
+      "url": "https://doi.org/10.1038/s41586-026-11367-w",
+      "hot": true
+    }
+  ]
+}
