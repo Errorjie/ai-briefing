@@ -1,0 +1,131 @@
+{
+  "edition": "每日简报",
+  "archiveId": "2026-12-18",
+  "date": "2026-12-18",
+  "weekday": "星期五",
+  "updatedAt": "08:03",
+  "headlineSummary": "字节公布可实时交互的 Seed-World 1.0 邀测接入，Mistral 开放两款预览权重。OpenAI 未核实有新额度重置，Meta 未核实 Muse 免费版额度有变化。半导体关注英飞凌 100 V GaN G5 和美光／Wolfspeed 的 300 mm SiC 封装散热合作。",
+  "metrics": [
+    {
+      "label": "精选条目",
+      "value": "6"
+    },
+    {
+      "label": "简报板块",
+      "value": "2"
+    },
+    {
+      "label": "预计阅读",
+      "value": "3 min"
+    }
+  ],
+  "sections": [
+    {
+      "title": "AI 动态",
+      "summary": "Seed-World 让用户控制生成中的场景，目前仅邀测；Mistral 开放 Nano 与 Flash 预览权重。Anthropic 测试跨应用听写；Google 全双工语音补报。未核实 OpenAI/Codex 有额外重置或 Plus 限额变化，也未核实 Meta Muse 免费版有新开放或额度调整。X 直开受限，部分公开镜像可核查。",
+      "itemIds": [
+        "20261218-seedworld",
+        "20261218-mistral",
+        "20261218-claude",
+        "20261218-geminilive"
+      ]
+    },
+    {
+      "title": "宽禁带半导体",
+      "summary": "国际：100 V GaN G5 已公布，300 mm 转产待推进；美光与 Wolfspeed 的 300 mm SiC 先进封装仍是开发计划。国内及凝聚态本窗口未核实有达到收录门槛的新结果。",
+      "itemIds": [
+        "20261218-infineon",
+        "20261218-sicpack"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "20261218-seedworld",
+      "category": "AI 动态",
+      "tag": "国内 AI",
+      "title": "豆包 Seed-World 1.0 公布接入方式：可实时探索生成的场景",
+      "summary": "火山方舟把 Seed-World 1.0 列为邀测。可以从文字或一张首帧图开始，用键鼠移动和换视角、拖拽物体，或在交互中用文字改变场景。",
+      "bullets": [
+        "单次交互最长 60 秒，可导出 720p、24 fps 视频与交互日志。这和提交提示词后等整段成片的 Seedance 不同。",
+        "API 需向客户经理申请；尚无全面开放或公开定价的确认。官方演示与录制视频不等于可导出的 3D 场景或经过独立验证的物理仿真。"
+      ],
+      "source": "官网 · 火山方舟模型公告与接入文档",
+      "time": "北京时间 12 月 17 日（接入文档更新日期）",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/seed-world-1-0",
+      "hot": true
+    },
+    {
+      "id": "20261218-mistral",
+      "category": "AI 动态",
+      "tag": "开放权重",
+      "title": "Mistral 5 Nano 与 Flash 发布预览权重",
+      "summary": "Mistral 与 NVIDIA 合作预训练两款模型。Nano 总参数约 95B、每次激活约 7B；Flash 约 422B、激活 24B。",
+      "bullets": [
+        "Nano 模型卡列出文本和图像输入、1M token 上下文，并称可在单张 H100 或 H200 上部署；不是普通消费级显卡的单卡承诺。",
+        "官方 API 预览价（每百万 token，输入／缓存输入／输出）：Nano 0.105／0.0125／0.30 美元，Flash 0.21／0.025／0.60 美元。权重可下载，但定制许可对部分商业用途有限制，不是无条件 MIT 开源。"
+      ],
+      "source": "官网 · Mistral 发布公告及官方模型卡",
+      "time": "12 月 17 日（公告日期，未注明时刻）",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "hot": true
+    },
+    {
+      "id": "20261218-claude",
+      "category": "AI 动态",
+      "tag": "Anthropic",
+      "title": "Claude 桌面版开始测试跨应用语音听写",
+      "summary": "Quick Write 将听写转成文字，直接输入其他应用当前光标处。正在 macOS、Windows 和 Linux（X11）分批开放 Beta。",
+      "bullets": [
+        "它是跨应用听写，不是 Claude Code 的双向语音；尚不能据此推断所有 Pro 账户已开放。",
+        "未核实 Claude Pro 有新的额度或价格调整。"
+      ],
+      "source": "官网 · Claude 更新日志",
+      "time": "12 月 17 日（公告日期，未注明时刻）",
+      "url": "https://claude.com/changelog/dictate-with-quick-write"
+    },
+    {
+      "id": "20261218-geminilive",
+      "category": "AI 动态",
+      "tag": "Google",
+      "title": "Gemini Live Duplex 1 可边说边听、持续看画面",
+      "summary": "补报未纳入上期的发布：Duplex 1 同时处理语音对话与摄像头／屏幕画面；另一个新模型 Gemini Live 1 面向常规实时语音。",
+      "bullets": [
+        "Duplex 1 主要针对英语优化，可在 AI Studio 试用，开发者接口为 Beta；API 免费和付费档均可用，但并发上限不同。Gemini 手机应用已上线的是 Live 1，不等于 Duplex 1 同步上线。",
+        "Google 宣布两个模型的命中缓存输入可享 95% 折扣；不是全部对话费用降低 95%。"
+      ],
+      "source": "官网 · Google DeepMind 博客及 Gemini API 更新日志",
+      "time": "北京时间 12 月 17 日凌晨发布（补报）",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "id": "20261218-infineon",
+      "category": "宽禁带半导体",
+      "tag": "国际·GaN",
+      "title": "英飞凌发布 100 V CoolGaN G5，300 mm 转产仍是计划",
+      "summary": "首款 IGC016K10S2 集成肖特基二极管，英飞凌称已供应，计划在 2027 年底前转向 300 mm 晶圆生产。",
+      "bullets": [
+        "厂商称比导通电阻较前代改善 40%；发布稿列出的典型 RDS(on) 为 1.3 mΩ、总栅电荷 15 nC、结壳热阻 0.5 °C/W，首款采用 3×5 mm 顶部散热封装。",
+        "发布稿未列出全部对应测试偏置及温度。比导通电阻的代际对比不等于实测转换器效率提升 40%。"
+      ],
+      "source": "英飞凌官网 · 企业发布",
+      "time": "12 月 17 日（公告日期，未注明时刻）",
+      "url": "https://www.infineon.com/technology-news/2026/inftn202612-042",
+      "hot": true
+    },
+    {
+      "id": "20261218-sicpack",
+      "category": "宽禁带半导体",
+      "tag": "国际·SiC",
+      "title": "美光与 Wolfspeed 将联合开发 300 mm SiC 封装散热方案",
+      "summary": "双方公布总额 6 亿美元的战略合作；首个联合开发项目以 300 mm 碳化硅缓解先进封装的热管理问题，并非新款功率器件发布。",
+      "bullets": [
+        "Wolfspeed 的监管文件列明联合开发初始期限为五年；协议也涵盖后续拓展到 GaN 材料、器件和应用的可能。",
+        "公告未给样品热阻、良率或量产结果。交易计划在美东 12 月 18 日完成，仍受交割条件约束。"
+      ],
+      "source": "Wolfspeed 投资者关系公告、SEC 8‑K · 签约与开发计划",
+      "time": "北京时间 12 月 17 日晚（公布）",
+      "url": "https://investor.wolfspeed.com/news/news-details/2026/Micron-and-Wolfspeed-Announce-600-Million-Strategic-Collaboration/default.aspx"
+    }
+  ]
+}
