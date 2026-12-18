@@ -1,14 +1,14 @@
 {
   "edition": "每日简报",
-  "archiveId": "2026-12-18",
-  "date": "2026-12-18",
-  "weekday": "星期五",
-  "updatedAt": "08:03",
-  "headlineSummary": "字节公布可实时交互的 Seed-World 1.0 邀测接入，Mistral 开放两款预览权重。OpenAI 未核实有新额度重置，Meta 未核实 Muse 免费版额度有变化。半导体关注英飞凌 100 V GaN G5 和美光／Wolfspeed 的 300 mm SiC 封装散热合作。",
+  "archiveId": "2026-12-19",
+  "date": "2026-12-19",
+  "weekday": "星期六",
+  "updatedAt": "08:00",
+  "headlineSummary": "符合条件的 ChatGPT Plus 用户可试用 Skydive，每周 60 分钟，不扣常规 Codex 额度。OpenAI 推出实时视频语音，Google 发布 Gemini Helium，Meta 开放 Glimmer 1.5 权重；半导体关注 YAlN/GaN 器件的 200 °C 表现和国内全彩 MicroLED 点亮。",
   "metrics": [
     {
       "label": "精选条目",
-      "value": "6"
+      "value": "9"
     },
     {
       "label": "简报板块",
@@ -16,116 +16,171 @@
     },
     {
       "label": "预计阅读",
-      "value": "3 min"
+      "value": "4 min"
     }
   ],
   "sections": [
     {
       "title": "AI 动态",
-      "summary": "Seed-World 让用户控制生成中的场景，目前仅邀测；Mistral 开放 Nano 与 Flash 预览权重。Anthropic 测试跨应用听写；Google 全双工语音补报。未核实 OpenAI/Codex 有额外重置或 Plus 限额变化，也未核实 Meta Muse 免费版有新开放或额度调整。X 直开受限，部分公开镜像可核查。",
+      "summary": "Plus 的 Skydive 试用每周 60 分钟，单独计量；尚未核实 ChatGPT／Codex 常规额度有额外重置。GPT-Live-1.2 与 Gemini Helium 上线，Meta 开放 Glimmer 权重，Claude Pro 分批推出浏览器安全输入表单。国内看地平线具身智能框架。未核实 Claude Pro 常规额度或 Muse 免费版视频额度变化；X 直访受限，部分公开帖通过镜像核对。",
       "itemIds": [
-        "20261218-seedworld",
-        "20261218-mistral",
-        "20261218-claude",
-        "20261218-geminilive"
+        "20261219-skydive",
+        "20261219-gptlive12",
+        "20261219-glimmer15",
+        "20261219-helium",
+        "20261219-claudesecureform",
+        "20261219-holoworld"
       ]
     },
     {
       "title": "宽禁带半导体",
-      "summary": "国际：100 V GaN G5 已公布，300 mm 转产待推进；美光与 Wolfspeed 的 300 mm SiC 先进封装仍是开发计划。国内及凝聚态本窗口未核实有达到收录门槛的新结果。",
+      "summary": "国际：3 nm YAlN 势垒 GaN HEMT 展示高温静态性能。国内：武汉星钥披露全彩 MicroLED 点亮，尚无量产数据。凝聚态：SnTe 薄膜约瑟夫森边缘超电流论文正式发表。",
       "itemIds": [
-        "20261218-infineon",
-        "20261218-sicpack"
+        "20261219-yaln",
+        "20261219-microled",
+        "20261219-snte"
       ]
     }
   ],
   "items": [
     {
-      "id": "20261218-seedworld",
+      "id": "20261219-skydive",
       "category": "AI 动态",
-      "tag": "国内 AI",
-      "title": "豆包 Seed-World 1.0 公布接入方式：可实时探索生成的场景",
-      "summary": "火山方舟把 Seed-World 1.0 列为邀测。可以从文字或一张首帧图开始，用键鼠移动和换视角、拖拽物体，或在交互中用文字改变场景。",
+      "tag": "免费试用",
+      "title": "ChatGPT Plus 的 Skydive 假日试用：每周 60 分钟，不扣常规 Codex 额度",
+      "summary": "OpenAI 向符合条件的 Plus 和 Business 标准席位分批开放桌面 Skydive。试用只限默认速度，免费时长独立计量，不是 Codex 全局重置或重置卡。",
       "bullets": [
-        "单次交互最长 60 秒，可导出 720p、24 fps 视频与交互日志。这和提交提示词后等整段成片的 Seedance 不同。",
-        "API 需向客户经理申请；尚无全面开放或公开定价的确认。官方演示与录制视频不等于可导出的 3D 场景或经过独立验证的物理仿真。"
+        "从第一次使用起每 7 天重置试用时长，不按自然周刷新。北京时间 2027/01/03 02:00 统一截止，届时未用完的试用分钟也失效。",
+        "Plus 试用不含欧洲经济区、英国、瑞士；Business 标准席位按其服务可用地区。资格自动生效，不需手动领取。Mac 需 macOS 26 或更新版本。",
+        "使用前可在最新版 ChatGPT 桌面端侧边栏查看 Skydive 入口；分批开放，不代表每个合格账号现在都已出现。"
       ],
-      "source": "官网 · 火山方舟模型公告与接入文档",
-      "time": "北京时间 12 月 17 日（接入文档更新日期）",
-      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/seed-world-1-0",
+      "source": "官网 · OpenAI 帮助中心",
+      "time": "12/18（官方所列分批推出日期）",
+      "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo",
       "hot": true
     },
     {
-      "id": "20261218-mistral",
+      "id": "20261219-gptlive12",
       "category": "AI 动态",
-      "tag": "开放权重",
-      "title": "Mistral 5 Nano 与 Flash 发布预览权重",
-      "summary": "Mistral 与 NVIDIA 合作预训练两款模型。Nano 总参数约 95B、每次激活约 7B；Flash 约 422B、激活 24B。",
+      "tag": "实时语音",
+      "title": "GPT-Live-1.2 上线：ChatGPT 能边看边听边说",
+      "summary": "OpenAI 推出接收实时视频的双工语音模型，也用于 Codex 语音和 Dot 通话。Plus、Pro 可在新版 iOS／Android ChatGPT 语音对话中共享摄像头或屏幕；这是实时理解，不是生成视频。",
       "bullets": [
-        "Nano 模型卡列出文本和图像输入、1M token 上下文，并称可在单张 H100 或 H200 上部署；不是普通消费级显卡的单卡承诺。",
-        "官方 API 预览价（每百万 token，输入／缓存输入／输出）：Nano 0.105／0.0125／0.30 美元，Flash 0.21／0.025／0.60 美元。权重可下载，但定制许可对部分商业用途有限制，不是无条件 MIT 开源。"
+        "Free、Go 使用音频版 GPT-Live-1.2 Quip。OpenAI 称 Plus、Pro、Business 打开视频不会加快语音额度消耗；不等于新发放额度。",
+        "API 按活跃会话计费：纯音频 0.05 美元/分钟，共享视频时 0.07 美元/分钟；后端模型和工具另计。https://developers.openai.com/api/docs/models/gpt-live-1.2",
+        "官方 X（12/19 00:21）：https://x.com/OpenAI/status/2133960979360985268；个人 X（Tibo Sottiaux @thsottiaux，12/19 03:33）：https://x.com/thsottiaux/status/2134009075126161575。套餐范围以官网为准。"
       ],
-      "source": "官网 · Mistral 发布公告及官方模型卡",
-      "time": "12 月 17 日（公告日期，未注明时刻）",
-      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "官网 · OpenAI；官方 X；个人 X（Tibo Sottiaux @thsottiaux）",
+      "time": "12/19 00:21（官方 X）",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "hot": true
     },
     {
-      "id": "20261218-claude",
+      "id": "20261219-glimmer15",
       "category": "AI 动态",
-      "tag": "Anthropic",
-      "title": "Claude 桌面版开始测试跨应用语音听写",
-      "summary": "Quick Write 将听写转成文字，直接输入其他应用当前光标处。正在 macOS、Windows 和 Linux（X11）分批开放 Beta。",
+      "tag": "本地模型",
+      "title": "Meta 开放 Muse Glimmer 1.5 的 30B 权重",
+      "summary": "Glimmer 1.5 面向本地编程与多步工具调用。Meta 提供全精度和两种量化权重，并发布本地推理引擎；这不是 Muse Video 2 的更新。",
       "bullets": [
-        "它是跨应用听写，不是 Claude Code 的双向语音；尚不能据此推断所有 Pro 账户已开放。",
-        "未核实 Claude Pro 有新的额度或价格调整。"
+        "Meta 报告，在支持的设备上，用 4 位权重及 4 位 KV 缓存可在 32 GB 内存运行约 100 万 token 上下文；并非所有 24 GB 显卡都能不卸载模型组件达到这一长度。",
+        "权重采用 Apache 2.0，可从 Meta 与 Hugging Face 下载：https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B。没有确认 Muse 免费版视频生成次数、上限或刷新规则变化。",
+        "个人 X（Meta 首席 AI 官 Alexandr Wang @alexandr_wang）：https://x.com/alexandr_wang/status/2134033542409601057；Meta 官网同步确认。"
+      ],
+      "source": "官网 · Meta AI Research；个人 X（Alexandr Wang @alexandr_wang）",
+      "time": "12/19 05:10（个人 X）",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "hot": true
+    },
+    {
+      "id": "20261219-helium",
+      "category": "AI 动态",
+      "tag": "模型上线",
+      "title": "Gemini Helium 正式进入 Gemini API 与 AI Studio",
+      "summary": "Google 推出定位于高吞吐任务和并行子智能体的 Helium，接棒 Hydrogen。Gemini API 与 AI Studio 提供免费和付费层，不能把免费层理解为无限量。",
+      "bullets": [
+        "接口支持最高 100 万 token 上下文，每请求默认 64K，提供五档推理强度。",
+        "标准付费 API 每百万 token：输入 1.50 美元、输出 7.50 美元（含推理 token）、缓存输入 0.075 美元。工具费用及消费端套餐另计。https://aistudio.google.com/docs/pricing#gemini-helium",
+        "Gemini 应用也开始分批上线：自动选模可用，Google AI Plus、Pro、Ultra 可通过模型菜单选择。官方 X：https://x.com/GeminiApp/status/2133964488571547738"
+      ],
+      "source": "官网 · Google Gemini API 更新日志及定价页；官方 X（Google DeepMind、Gemini）",
+      "time": "12/19 00:33（官方 X）",
+      "url": "https://aistudio.google.com/docs/changelog#12-18-2026",
+      "hot": true
+    },
+    {
+      "id": "20261219-claudesecureform",
+      "category": "AI 动态",
+      "tag": "浏览器",
+      "title": "Claude Pro 开始推出浏览器安全输入表单",
+      "summary": "在 Claude Cowork、Claude in Chrome 或云浏览器的相应任务中，可用专用表单填 PIN 和 API 密钥，不必把它们贴进聊天。",
+      "bullets": [
+        "Pro、Max、Ultra 和符合条件的 Team、Enterprise 正分批开放；这不表示每个 Pro 账号已可用，团队与企业套餐不含该云浏览器。",
+        "这是浏览器任务功能，不是 Claude Pro 的价格或额度调整。"
       ],
       "source": "官网 · Claude 更新日志",
-      "time": "12 月 17 日（公告日期，未注明时刻）",
-      "url": "https://claude.com/changelog/dictate-with-quick-write"
+      "time": "12/18（公告日期）",
+      "url": "https://claude.com/changelog/secure-form-pins-and-api-keys",
+      "hot": false
     },
     {
-      "id": "20261218-geminilive",
+      "id": "20261219-holoworld",
       "category": "AI 动态",
-      "tag": "Google",
-      "title": "Gemini Live Duplex 1 可边说边听、持续看画面",
-      "summary": "补报未纳入上期的发布：Duplex 1 同时处理语音对话与摄像头／屏幕画面；另一个新模型 Gemini Live 1 面向常规实时语音。",
+      "tag": "国内AI",
+      "title": "地平线发布 HoloWorld 具身智能框架",
+      "summary": "地平线在技术生态大会上把视觉、全身控制、操作、世界仿真与任务调度整合到同一框架中。看点是机器人各模块如何配合，不是又发布了一个单独的视频生成模型。",
       "bullets": [
-        "Duplex 1 主要针对英语优化，可在 AI Studio 试用，开发者接口为 Beta；API 免费和付费档均可用，但并发上限不同。Gemini 手机应用已上线的是 Live 1，不等于 Duplex 1 同步上线。",
-        "Google 宣布两个模型的命中缓存输入可享 95% 折扣；不是全部对话费用降低 95%。"
+        "大会报道列出 LoFT、HoloMotion-2、HoloBrain-0.5、HWM-0、HoloAgent-1 五个模块。HWM-0 此前已发布，不算新模型；官方微博另展示了 HoloMotion 驱动不同构型机器人完成同步舞蹈。https://weibo.com/2/detail/5377621577959048",
+        "大会将 HoloWorld 定位为开源框架；各模块可下载的代码、权重、许可证和复现实测未逐一确认，不等于整套当日已开放。"
       ],
-      "source": "官网 · Google DeepMind 博客及 Gemini API 更新日志",
-      "time": "北京时间 12 月 17 日凌晨发布（补报）",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-    },
-    {
-      "id": "20261218-infineon",
-      "category": "宽禁带半导体",
-      "tag": "国际·GaN",
-      "title": "英飞凌发布 100 V CoolGaN G5，300 mm 转产仍是计划",
-      "summary": "首款 IGC016K10S2 集成肖特基二极管，英飞凌称已供应，计划在 2027 年底前转向 300 mm 晶圆生产。",
-      "bullets": [
-        "厂商称比导通电阻较前代改善 40%；发布稿列出的典型 RDS(on) 为 1.3 mΩ、总栅电荷 15 nC、结壳热阻 0.5 °C/W，首款采用 3×5 mm 顶部散热封装。",
-        "发布稿未列出全部对应测试偏置及温度。比导通电阻的代际对比不等于实测转换器效率提升 40%。"
-      ],
-      "source": "英飞凌官网 · 企业发布",
-      "time": "12 月 17 日（公告日期，未注明时刻）",
-      "url": "https://www.infineon.com/technology-news/2026/inftn202612-042",
+      "source": "地平线技术生态大会 · 界面新闻现场报道、地平线官方微博演示",
+      "time": "12/18（大会公告）",
+      "url": "https://www.jiemian.com/article/15464582.html",
       "hot": true
     },
     {
-      "id": "20261218-sicpack",
+      "id": "20261219-yaln",
       "category": "宽禁带半导体",
-      "tag": "国际·SiC",
-      "title": "美光与 Wolfspeed 将联合开发 300 mm SiC 封装散热方案",
-      "summary": "双方公布总额 6 亿美元的战略合作；首个联合开发项目以 300 mm 碳化硅缓解先进封装的热管理问题，并非新款功率器件发布。",
+      "tag": "超薄势垒",
+      "title": "3 nm YAlN 势垒 GaN HEMT：200 °C 时仍有 0.90 A/mm",
+      "summary": "美国圣母大学与密歇根大学用等离子辅助分子束外延生长 3 nm YAlN／2 nm AlN／GaN，制成 100 nm 栅长的 HEMT。论文正式发表于 Applied Physics Letters。",
       "bullets": [
-        "Wolfspeed 的监管文件列明联合开发初始期限为五年；协议也涵盖后续拓展到 GaN 材料、器件和应用的可能。",
-        "公告未给样品热阻、良率或量产结果。交易计划在美东 12 月 18 日完成，仍受交割条件约束。"
+        "同一器件比较：298→473 K，饱和电流密度 1.05→0.90 A/mm，外部峰值跨导 290→260 mS/mm；VDS=1 V 时阈值漂移小于 0.1 V（图 6）。",
+        "欧姆接触／接入电阻限制外部性能。200 °C 是探针台测试上限；静态随温度测量不等于高温寿命、动态可靠性或射频性能已验证。"
       ],
-      "source": "Wolfspeed 投资者关系公告、SEC 8‑K · 签约与开发计划",
-      "time": "北京时间 12 月 17 日晚（公布）",
-      "url": "https://investor.wolfspeed.com/news/news-details/2026/Micron-and-Wolfspeed-Announce-600-Million-Strategic-Collaboration/default.aspx"
+      "source": "Applied Physics Letters · 同行评审 · 国际（美国）",
+      "time": "12/18（期刊在线发表）",
+      "url": "https://doi.org/10.1063/5.0352088",
+      "hot": true
+    },
+    {
+      "id": "20261219-microled",
+      "category": "宽禁带半导体",
+      "tag": "光电集成",
+      "title": "武汉星钥称已点亮 8 英寸硅基 GaN 全彩 MicroLED 样品",
+      "summary": "星钥半导体称，在自有 8 英寸 GaN-on-Si 产线上用晶圆级混合键合做出可点亮的垂直堆叠单片全彩微显示屏。8 英寸指工艺晶圆，不是屏幕大小。",
+      "bullets": [
+        "武汉市科技局此前披露的是单色微显示屏小批量交付，这次是全彩样品验证。https://kjj.wuhan.gov.cn/xwzx_8/kjspxw/202610/t20261009_2857818.html",
+        "报道转述企业公告；未见足以横向比较的点亮良率、亮度、寿命及量产数据。点亮不等于量产。"
+      ],
+      "source": "企业自述（集邦咨询公开转述）· 国内（武汉）",
+      "time": "12/18（企业披露日期）",
+      "url": "https://www.trendforce.cn/industry-news/optoelectronics/20261218-10070.html",
+      "hot": false
+    },
+    {
+      "id": "20261219-snte",
+      "category": "宽禁带半导体",
+      "tag": "凝聚态",
+      "title": "SnTe 薄膜体内仍导电，约瑟夫森超电流集中在边缘",
+      "summary": "Nature Materials 正式发表的研究显示：10 个双原子层厚的 SnTe(111) 薄膜制成约瑟夫森结后，在体内仍导电的情况下，超电流仍主要沿边缘传输。这为研究拓扑超导提供新的实验平台。",
+      "bullets": [
+        "在该薄膜约瑟夫森结中，边缘超电流信号在面外约 0.8 T、面内约 6 T 仍可见。两个数对应不同磁场方向，不应直接当作同条件纪录。",
+        "研究还报告约瑟夫森二极管效应；边缘信号不是已直接探测到马约拉纳零模，也不等于证明拓扑超导。"
+      ],
+      "source": "Nature Materials · 同行评审 · 凝聚态",
+      "time": "12/18（期刊在线发表）",
+      "url": "https://www.nature.com/articles/s41563-026-02824-y",
+      "hot": false
     }
   ]
 }
