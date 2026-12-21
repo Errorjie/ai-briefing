@@ -1,0 +1,69 @@
+{
+  "edition": "每日简报",
+  "archiveId": "2026-12-21",
+  "date": "2026-12-21",
+  "weekday": "星期一",
+  "updatedAt": "08:05",
+  "headlineSummary": "Tibo 在 Codex 重置预告后发文称「回到 100%」，但未说明 Plus 和具体窗口覆盖范围；世界人工智能合作组织在上海开始运作。宽禁带半导体本期未核实达到门槛的新成果。",
+  "metrics": [
+    {
+      "label": "精选条目",
+      "value": "2"
+    },
+    {
+      "label": "简报板块",
+      "value": "2"
+    },
+    {
+      "label": "预计阅读",
+      "value": "2 min"
+    }
+  ],
+  "sections": [
+    {
+      "title": "AI 动态",
+      "summary": "OpenAI 有 Codex 重置后续；所查 Anthropic、Meta、Google 来源未核实新的重大产品上线、额度或价格变动，包括 Claude Pro 与 Muse 免费版。国内关注世界人工智能合作组织。X 直访受限，部分公开帖通过镜像核对。",
+      "itemIds": [
+        "20261221-codex-reset-followup",
+        "20261221-waico"
+      ]
+    },
+    {
+      "title": "宽禁带半导体",
+      "summary": "国内、国际均未核实达到门槛的新器件、材料或产线成果；小米 U6G GaN 功放和浙大／镓仁氧化镓研究的当日转载不是新披露。凝聚态也未核实达到门槛的新突破。",
+      "itemIds": []
+    }
+  ],
+  "items": [
+    {
+      "id": "20261221-codex-reset-followup",
+      "category": "AI 动态",
+      "tag": "额度跟进",
+      "title": "Codex 重置后续：Tibo 发文称「回到 100%」，Plus 覆盖范围仍不明",
+      "summary": "补充上期预告：OpenAI 的 Thibault Sottiaux 在北京时间 12 月 20 日 06:21 发文说「Back to 100%」。这是预告之后的公开更新，但原文没有列出覆盖套餐、用量窗口或发放方式。",
+      "bullets": [
+        "06:21 是发帖时刻，不是所有账号的刷新时刻。尚未找到官网对这一次重置的覆盖范围确认，不能据此判断所有 Plus 用户都已收到。",
+        "OpenAI 帮助中心说明：如果是自动重置，符合条件的额度会直接刷新，不需要领取，也不会出现在重置卡历史里。这是通用规则，并非对本次范围的确认。https://help.openai.com/en/articles/20001498-how-resets-work-in-codex"
+      ],
+      "source": "个人 X · Thibault Sottiaux @thsottiaux（公开镜像核对）；官网 · OpenAI 帮助中心（通用规则）",
+      "time": "12/20 06:21（后续发帖，补报）",
+      "url": "https://x.com/thsottiaux/status/2134413765903069224",
+      "hot": true
+    },
+    {
+      "id": "20261221-waico",
+      "category": "AI 动态",
+      "tag": "国内 AI",
+      "title": "世界人工智能合作组织在上海启动运作，次日成员代表参访 AI 应用",
+      "summary": "外交部确认，世界人工智能合作组织 12 月 19 日召开首次理事会全体会议并开始实体化运作。12 月 20 日，来沪代表参访气象预警、通信等 AI 应用。",
+      "bullets": [
+        "首次理事会通过议事规则、秘书处工作条例及财务条例，任命陈杰为首任秘书长；这不是新的国内强制 AI 监管规定。",
+        "赞比亚科技部长在参访时表示希望进一步讨论引入 AI 气象预报工具；这是合作意向，不等于已签约或部署。https://www.thepaper.cn/newsDetail_forward_34748158"
+      ],
+      "source": "官网 · 中国外交部；12 月 20 日参访据澎湃新闻现场报道",
+      "time": "12/19 22:41（外交部通报）；12/20（参访）",
+      "url": "https://www.mfa.gov.cn/wjbxw_new/202612/t20261219_12082991.shtml",
+      "hot": true
+    }
+  ]
+}

@@ -1,14 +1,14 @@
 {
   "edition": "每日简报",
-  "archiveId": "2026-12-20",
-  "date": "2026-12-20",
-  "weekday": "星期日",
-  "updatedAt": "08:00",
-  "headlineSummary": "Tibo 预告 Codex 重置，Plus 是否覆盖、是否到账仍待确认；Anthropic 预告下一版 Opus 的预训练研究限制，北京人形发布具身世界模型。未核实 Meta Muse 免费版、Google 或 Claude Pro 有新的额度／价格变化。宽禁带方面，英飞凌披露与英诺赛科的德国 GaN 专利案新裁决。",
+  "archiveId": "2026-12-21",
+  "date": "2026-12-21",
+  "weekday": "星期一",
+  "updatedAt": "08:05",
+  "headlineSummary": "Tibo 在 Codex 重置预告后发文称「回到 100%」，但未说明 Plus 和具体窗口覆盖范围；世界人工智能合作组织在上海开始运作。宽禁带半导体本期未核实达到门槛的新成果。",
   "metrics": [
     {
       "label": "精选条目",
-      "value": "5"
+      "value": "2"
     },
     {
       "label": "简报板块",
@@ -16,101 +16,54 @@
     },
     {
       "label": "预计阅读",
-      "value": "3 min"
+      "value": "2 min"
     }
   ],
   "sections": [
     {
       "title": "AI 动态",
-      "summary": "OpenAI：额度重置预告及 Astra 可玩场景活动。Anthropic：下一版 Opus 的预训练研究限制，不是 Pro 额度变化。Meta：未核实新的 Muse 免费版视频配额或重大产品更新。Google：未核实继 Helium 后的重要产品、价格或额度变化。国内 AI 看北京人形的具身世界模型。X 直访受限，部分公开帖经镜像核对。",
+      "summary": "OpenAI 有 Codex 重置后续；所查 Anthropic、Meta、Google 来源未核实新的重大产品上线、额度或价格变动，包括 Claude Pro 与 Muse 免费版。国内关注世界人工智能合作组织。X 直访受限，部分公开帖通过镜像核对。",
       "itemIds": [
-        "20261220-codex-reset",
-        "20261220-claude-pretraining",
-        "20261220-pelican-unify",
-        "20261220-astra-worlds"
+        "20261221-codex-reset-followup",
+        "20261221-waico"
       ]
     },
     {
       "title": "宽禁带半导体",
-      "summary": "国际／国内产业交叉：德国 GaN 专利案有新进展，来源为当事方公告。本期未核实达到门槛的国内或国际新器件实测成果，也未核实达到门槛的新凝聚态突破。",
-      "itemIds": [
-        "20261220-innoscience-infineon"
-      ]
+      "summary": "国内、国际均未核实达到门槛的新器件、材料或产线成果；小米 U6G GaN 功放和浙大／镓仁氧化镓研究的当日转载不是新披露。凝聚态也未核实达到门槛的新突破。",
+      "itemIds": []
     }
   ],
   "items": [
     {
-      "id": "20261220-codex-reset",
+      "id": "20261221-codex-reset-followup",
       "category": "AI 动态",
-      "tag": "额度预告",
-      "title": "Tibo 预告 Codex 额度重置，Plus 是否覆盖仍未说明",
-      "summary": "OpenAI 核心产品负责人 Thibault Sottiaux 在 X 表示，计划最晚于北京时间 12 月 20 日 08:00 推出一次重置。原帖未说明覆盖套餐、5 小时／周窗口或是否发放重置卡。",
+      "tag": "额度跟进",
+      "title": "Codex 重置后续：Tibo 发文称「回到 100%」，Plus 覆盖范围仍不明",
+      "summary": "补充上期预告：OpenAI 的 Thibault Sottiaux 在北京时间 12 月 20 日 06:21 发文说「Back to 100%」。这是预告之后的公开更新，但原文没有列出覆盖套餐、用量窗口或发放方式。",
       "bullets": [
-        "原帖发布于北京时间 12 月 19 日 13:41；它给的是计划最晚时间，不等于已经到账。截稿未找到可核验的完成确认，官网尚未确认本次范围。",
-        "这不是常规账户窗口刷新。若要判定是否实际收到，以桌面端「设置 → 用量」及后续官方说明为准，不用第三方倒计时判断到账。"
+        "06:21 是发帖时刻，不是所有账号的刷新时刻。尚未找到官网对这一次重置的覆盖范围确认，不能据此判断所有 Plus 用户都已收到。",
+        "OpenAI 帮助中心说明：如果是自动重置，符合条件的额度会直接刷新，不需要领取，也不会出现在重置卡历史里。这是通用规则，并非对本次范围的确认。https://help.openai.com/en/articles/20001498-how-resets-work-in-codex"
       ],
-      "source": "个人 X · Thibault Sottiaux @thsottiaux（镜像核对原帖）",
-      "time": "12/19 13:41 预告；计划最晚 12/20 08:00",
-      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "source": "个人 X · Thibault Sottiaux @thsottiaux（公开镜像核对）；官网 · OpenAI 帮助中心（通用规则）",
+      "time": "12/20 06:21（后续发帖，补报）",
+      "url": "https://x.com/thsottiaux/status/2134413765903069224",
       "hot": true
     },
     {
-      "id": "20261220-claude-pretraining",
-      "category": "AI 动态",
-      "tag": "功能预告",
-      "title": "Anthropic 预告：下一版 Opus 将限制大语言模型预训练研究",
-      "summary": "Anthropic 确认计划从下一版 Opus 起默认限制与大语言模型预训练直接相关的请求。这不是 Claude Pro 的额度或价格调整，也不是现有 Opus 已全面生效。",
-      "bullets": [
-        "范围包括预训练数据、分词器、架构、优化器和规模研究，不限模型大小；官方说一般编程及其他类型的机器学习不是目标，但可能误拦。",
-        "触发时会明确提示；Anthropic 应用将自动回退至较早的 Claude 模型，API 开发者可选择启用回退。下一版 Opus 的上线时间未在该公告说明。"
-      ],
-      "source": "官网 · Anthropic（联创兼负责任扩展负责人 Sam McCandlish）",
-      "time": "12/18（官网所列公告日期，未给时刻）",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "hot": true
-    },
-    {
-      "id": "20261220-pelican-unify",
+      "id": "20261221-waico",
       "category": "AI 动态",
       "tag": "国内 AI",
-      "title": "北京人形发布 Pelican-Unify 2.0，面向机器人规划与空间推理",
-      "summary": "北京人形在 12 月 19 日生态大会发布该系列，含面向开放场景推演的 65B Ultra 与强调端侧空间推理的 8B Nano。这是面向具身任务的世界模型，不只是生成一段视频。",
+      "title": "世界人工智能合作组织在上海启动运作，次日成员代表参访 AI 应用",
+      "summary": "外交部确认，世界人工智能合作组织 12 月 19 日召开首次理事会全体会议并开始实体化运作。12 月 20 日，来沪代表参访气象预警、通信等 AI 应用。",
       "bullets": [
-        "机构报告：Ultra 在 WorldAtlas 的 Image Dynamic 赛道得 71.44 分；Nano 在 RBench 的指定评测口径下平均 0.788。是两套不同评测，不能横比。",
-        "官方展示了长程任务规划样例。榜单成绩和演示不等于真机跨场景成功率；本期未核实全部版本的可下载权重或开放 API。"
+        "首次理事会通过议事规则、秘书处工作条例及财务条例，任命陈杰为首任秘书长；这不是新的国内强制 AI 监管规定。",
+        "赞比亚科技部长在参访时表示希望进一步讨论引入 AI 气象预报工具；这是合作意向，不等于已签约或部署。https://www.thepaper.cn/newsDetail_forward_34748158"
       ],
-      "source": "官网 · 北京人形机器人创新中心（大会发布及机构自报结果）",
-      "time": "12/19（大会发布）",
-      "url": "https://www.x-humanoid.com/chanpinjishu/218",
+      "source": "官网 · 中国外交部；12 月 20 日参访据澎湃新闻现场报道",
+      "time": "12/19 22:41（外交部通报）；12/20（参访）",
+      "url": "https://www.mfa.gov.cn/wjbxw_new/202612/t20261219_12082991.shtml",
       "hot": true
-    },
-    {
-      "id": "20261220-astra-worlds",
-      "category": "AI 动态",
-      "tag": "创作活动",
-      "title": "OpenAI 发起 Astra Worlds：用 GPT‑6.3 Astra 做可玩的场景",
-      "summary": "开发者社区发起可玩场景创作活动。它展示的是用现有模型写代码、做交互的用途，不代表 OpenAI 发布了可模拟物理的世界模型。",
-      "bullets": [
-        "参赛需公开发布不超过 3 分钟的演示并提交原帖链接；投稿截止为北京时间 12 月 22 日 04:00。",
-        "活动公告未承诺额外额度，与 Tibo 的重置预告是两件事。"
-      ],
-      "source": "官网 · OpenAI Developer Community 公告",
-      "time": "12/19 公告；12/22 04:00 截止",
-      "url": "https://community.openai.com/t/community-challenge-build-a-playable-world-with-gpt-6-3-astra/1441068"
-    },
-    {
-      "id": "20261220-innoscience-infineon",
-      "category": "宽禁带半导体",
-      "tag": "产业进展",
-      "title": "英飞凌称慕尼黑法院维持此前涉及英诺赛科的 GaN 裁决范围",
-      "summary": "据英飞凌 12 月 18 日公告，慕尼黑第一地方法院认为 7 月裁决已经覆盖按修订专利提出的主张，没有扩大裁决范围。此前禁令针对在德国进口、销售或推广涉案侵权产品。",
-      "bullets": [
-        "德国联邦专利法院于 12 月 10 日在无效程序中以修订形式维持涉案专利；本次不是新发一项全球禁令。",
-        "这是当事企业对德国裁决的说明，并非器件性能结果；未取得裁判原文或对方本次回应，不能据此推断全部 GaN 产品、其他地区的销售或供应。"
-      ],
-      "source": "官网 · 英飞凌（当事方公告，德国／中国）",
-      "time": "12/18（公告及裁决日期，未给时刻）",
-      "url": "https://www.infineon.cn/press-release/2026/infpr202612-044"
     }
   ]
 }
