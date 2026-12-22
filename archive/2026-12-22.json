@@ -1,0 +1,134 @@
+{
+  "edition": "每日简报",
+  "archiveId": "2026-12-22",
+  "date": "2026-12-22",
+  "weekday": "星期二",
+  "updatedAt": "08:03",
+  "headlineSummary": "Claude 5.6 上线，符合条件的 Pro 等付费用户迎来假期用量半扣及一次手动重置；OpenAI 仅向受邀伙伴开放 GPT‑Ada，Google 推出 Antigravity 移动端。Meta Muse 免费版未核实新的重大调整。宽禁带方面，英飞凌签订 200 mm SiC 外延材料协议。",
+  "metrics": [
+    {
+      "label": "精选条目",
+      "value": "6"
+    },
+    {
+      "label": "简报板块",
+      "value": "2"
+    },
+    {
+      "label": "预计阅读",
+      "value": "4 min"
+    }
+  ],
+  "sections": [
+    {
+      "title": "AI 动态",
+      "summary": "Anthropic 更新模型与假期用量，OpenAI 发布受限预览，Google 更新移动端；未核实 Meta Muse 免费版或 Codex Plus 有新的额度、价格或重置变化。国内关注紫东太初具身模型。X 直访受限，已用公开镜像核对部分官方与个人原帖，覆盖不完整。",
+      "itemIds": [
+        "20261222-claude-holiday",
+        "20261222-claude-56",
+        "20261222-openai-voyager",
+        "20261222-antigravity-mobile",
+        "20261222-taichu-embodied"
+      ]
+    },
+    {
+      "title": "宽禁带半导体",
+      "summary": "国际方面，200 mm SiC 外延供应链有新协议；国内材料、器件与产线及凝聚态物理未核实达到门槛的新进展。",
+      "itemIds": [
+        "20261222-infineon-resonac"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "20261222-claude-holiday",
+      "category": "AI 动态",
+      "tag": "额度优惠",
+      "title": "Claude Pro 假期用量减半计入，符合条件者另有一次手动重置",
+      "summary": "北京时间 12 月 22 日 03:00 至 2027 年 1 月 4 日 08:00，符合条件的 Pro、Max、Ultra、Team 和按席位付费的 Enterprise 用户，新用量按半数计入 5 小时和周额度。活动自动生效，已用额度不清零。",
+      "bullets": [
+        "Pro 等个人账号须在北京时间 12 月 22 日 02:00 前创建；一次性重置另要求订阅在该时刻前开始，团队席位也有对应条件。",
+        "符合条件者在「设置 → 用量」手动使用重置，截止 12 月 25 日 15:59，同时清除 5 小时和周用量，不改变正常刷新时刻。",
+        "适用于 Claude 网页、桌面、移动端及 Claude Code 的订阅用量；不适用 API 或付费用量积分，Pro 的 Fable 用量不享受半扣。官方 X：https://x.com/ClaudeDevs/status/2135099285721289000；Boris 原帖：https://x.com/bcherny/status/2135104183485501802"
+      ],
+      "source": "官网 · Claude 帮助中心；官方 X · @ClaudeDevs；个人 X · Boris Cherny @bcherny（镜像核对）",
+      "time": "12/22 03:00 生效；12/25 15:59 重置截止；01/04 08:00 活动结束",
+      "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+      "hot": true
+    },
+    {
+      "id": "20261222-claude-56",
+      "category": "AI 动态",
+      "tag": "模型与创作",
+      "title": "Claude Opus 5.6、Sonnet 5.6 上线，Pro 可试 3D Builds",
+      "summary": "两个模型均已开放给 Claude 付费方案，Sonnet 5.6 成为免费版默认模型。Anthropic 强调编码、视觉理解和分析提升；视频演示是模型写代码渲染，不是原生视频生成。",
+      "bullets": [
+        "Claude API 标准价与上一代相同：Opus 每百万输入／输出 token 为 4／20 美元，Sonnet 为 2／10 美元。API 计费与 Pro 订阅分开。",
+        "Claude 3D Builds 在 Pro、Max、Ultra 开放 Beta，可描述、修改并导出 3D 模型用于制作或打印；这是早期设计工具，演示不是制造或强度验证。https://claude.com/resources/articles/claude-3d-builds",
+        "此前预告的 LLM 预训练研究限制已随模型上线；Anthropic 称不针对日常编程或一般机器学习。"
+      ],
+      "source": "官网 · Anthropic 发布与 Claude 产品公告",
+      "time": "12/21（Anthropic 官网所列日期，未注明时区和时刻）",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "hot": true
+    },
+    {
+      "id": "20261222-openai-voyager",
+      "category": "AI 动态",
+      "tag": "限量预览",
+      "title": "OpenAI 推出 Voyager，GPT‑Ada 只向受邀合作方预览",
+      "summary": "GPT‑Ada 是 Voyager 首个模型。合作伙伴可通过 Codex、API 或合作平台使用；不是 ChatGPT Plus 现有模型，也不是公开开放的 API。未核实新的常规 Codex 额度重置。",
+      "bullets": [
+        "OpenAI 展示了可编辑的 3D 场景与芯片设计案例：其 RISC‑V 核在仿真中启动 Linux，未据此证明芯片已流片或实测。3D 场景案例也不等于独立世界模型上线。",
+        "研究团队报告用 GPT‑Ada 推进宇宙学和粒子物理模拟，两项工作仍是预印本，未经过同行评审。https://openai.com/index/gpt-ada-physics/",
+        "官方 X 原帖：https://x.com/OpenAI/status/2135014448427565210"
+      ],
+      "source": "官网 · OpenAI Voyager 与物理研究公告；官方 X · @OpenAI（镜像核对）",
+      "time": "12/21 22:08（官方 X 公告）",
+      "url": "https://openai.com/index/voyager/",
+      "hot": true
+    },
+    {
+      "id": "20261222-antigravity-mobile",
+      "category": "AI 动态",
+      "tag": "移动端",
+      "title": "Google Antigravity 上线移动端，可开云任务或接管桌面会话",
+      "summary": "移动端开始推出，可启动 Google 托管的 Remote Agents，也可配对电脑查看进度、审核差异、批准操作和继续指挥任务。",
+      "bullets": [
+        "要求 Android 14+、iOS/iPadOS 26+；个人 Google 账号可用。符合条件的 Workspace 账号先支持 Android，iOS 尚待开放。",
+        "云任务无需让本机在线；远控本机会话需要已配对电脑在线。Pro、Ultra 的云任务上限更高，此次未见新的具体额度数值。",
+        "官方 X 原帖：https://x.com/antigravity/status/2135071849931559109；设备条件：https://antigravity.google/product/antigravity-mobile/"
+      ],
+      "source": "官网 · Google Antigravity 博客和产品页；官方 X · @antigravity（镜像核对）",
+      "time": "12/22 01:56（官方 X 公告）",
+      "url": "https://antigravity.google/blog/antigravity-mobile/"
+    },
+    {
+      "id": "20261222-taichu-embodied",
+      "category": "AI 动态",
+      "tag": "国内 AI",
+      "title": "紫东太初开放 4B 具身模型，公开训练代码与仿真评测",
+      "summary": "ZDTaichu5.1‑4B 接受图像、视频和文本，面向空间理解及多步骤机器人操作。项目仓库列出基础权重、训练数据及四套仿真评测环境。",
+      "bullets": [
+        "团队自测的 14 项通用视觉／空间评测均分为 71.06，同表上一代 9B 模型为 69.36；这是基准均分，不是真机任务成功率。",
+        "发布方展示了双臂机器人的真机操作，但仓库注明真机部署脚本尚待补齐，不能据演示推断跨设备泛化已经独立验证。"
+      ],
+      "source": "官方项目仓库 · Taichu-AI；发布日参考证券时报",
+      "time": "12/21（发布）",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+    },
+    {
+      "id": "20261222-infineon-resonac",
+      "category": "宽禁带半导体",
+      "tag": "国际产业",
+      "title": "英飞凌与 Resonac 签订多年 200 mm SiC 外延材料供货协议",
+      "summary": "德国英飞凌与日本 Resonac 宣布签署多年供货协议，为英飞凌从 150 mm 转向 200 mm SiC 制造补充外延材料来源。供应链动作与器件性能进展是两回事。",
+      "bullets": [
+        "协议标的是 200 mm SiC 外延材料；公告未给出供货量、价格、具体交付日、缺陷密度或量产良率，不能据此判断转产已完成。"
+      ],
+      "source": "企业官网 · Infineon 新闻稿（企业自述）",
+      "time": "12/21（公司公告）",
+      "url": "https://www.infineon.com/press-release/2026/infpr202612-043"
+    }
+  ]
+}
