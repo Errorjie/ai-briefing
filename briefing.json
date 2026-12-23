@@ -1,134 +1,183 @@
 {
   "edition": "每日简报",
-  "archiveId": "2026-12-22",
-  "date": "2026-12-22",
-  "weekday": "星期二",
+  "archiveId": "2026-12-23",
+  "date": "2026-12-23",
+  "weekday": "星期三",
   "updatedAt": "08:03",
-  "headlineSummary": "Claude 5.6 上线，符合条件的 Pro 等付费用户迎来假期用量半扣及一次手动重置；OpenAI 仅向受邀伙伴开放 GPT‑Ada，Google 推出 Antigravity 移动端。Meta Muse 免费版未核实新的重大调整。宽禁带方面，英飞凌签订 200 mm SiC 外延材料协议。",
+  "headlineSummary": "Claude Pro 新增项目间通信，Dot 企业版会议纪要；Google 发布智能体安全评估，Muse 协作网络补报，Kimi Flash 上线。β-Ga₂O₃ 表面二维电子有效质量异常增强；新增产业就业板块追踪源杰光芯片订单及艾森南通材料基地进展。",
   "metrics": [
     {
       "label": "精选条目",
-      "value": "6"
+      "value": "9"
     },
     {
       "label": "简报板块",
-      "value": "2"
+      "value": "3"
     },
     {
       "label": "预计阅读",
-      "value": "4 min"
+      "value": "5 min"
     }
   ],
   "sections": [
     {
       "title": "AI 动态",
-      "summary": "Anthropic 更新模型与假期用量，OpenAI 发布受限预览，Google 更新移动端；未核实 Meta Muse 免费版或 Codex Plus 有新的额度、价格或重置变化。国内关注紫东太初具身模型。X 直访受限，已用公开镜像核对部分官方与个人原帖，覆盖不完整。",
+      "summary": "OpenAI、Anthropic、Google 有产品或研究更新，Meta 新协作功能补报；未核实 Codex 新额外重置、Claude Pro 新额度变化或 Muse 免费版视频额度调整。国内关注 Kimi，另有 Mistral 科研团队。直访 X 受限，部分官方/个人账号与原帖通过公开镜像核对，覆盖不完整。",
       "itemIds": [
-        "20261222-claude-holiday",
-        "20261222-claude-56",
-        "20261222-openai-voyager",
-        "20261222-antigravity-mobile",
-        "20261222-taichu-embodied"
+        "20261223-claude-projects",
+        "20261223-dot-meeting",
+        "20261223-deepmind-oversight",
+        "20261223-muse-network",
+        "20261223-kimi-flash",
+        "20261223-mistral-discovery"
       ]
     },
     {
       "title": "宽禁带半导体",
-      "summary": "国际方面，200 mm SiC 外延供应链有新协议；国内材料、器件与产线及凝聚态物理未核实达到门槛的新进展。",
+      "summary": "国际方面 β-Ga₂O₃ 表面二维电子系统正式论文值得关注；国内未核实达到门槛的新宽禁带成果，其他凝聚态方向未核实达到高门槛的新突破。",
       "itemIds": [
-        "20261222-infineon-resonac"
+        "20261223-ga2o3-arpes"
+      ]
+    },
+    {
+      "title": "国内半导体产业与就业",
+      "summary": "首期：光芯片订单与电子材料基地取得实质进展，均属市场信号而非直接招聘证据。未核实符合门槛的新增博士招聘、裁员或薪资统计。",
+      "itemIds": [
+        "20261223-yuanjie-order",
+        "20261223-aisen-nantong"
       ]
     }
   ],
   "items": [
     {
-      "id": "20261222-claude-holiday",
+      "id": "20261223-claude-projects",
       "category": "AI 动态",
-      "tag": "额度优惠",
-      "title": "Claude Pro 假期用量减半计入，符合条件者另有一次手动重置",
-      "summary": "北京时间 12 月 22 日 03:00 至 2027 年 1 月 4 日 08:00，符合条件的 Pro、Max、Ultra、Team 和按席位付费的 Enterprise 用户，新用量按半数计入 5 小时和周额度。活动自动生效，已用额度不清零。",
+      "tag": "功能更新",
+      "title": "Claude Pro 开始测试项目间互相通信",
+      "summary": "Claude 应用的 Pro、Max、Ultra 可在 Beta 中让不同 Project 互相询问、交换任务所需信息。多个线程可并行处理子任务。",
       "bullets": [
-        "Pro 等个人账号须在北京时间 12 月 22 日 02:00 前创建；一次性重置另要求订阅在该时刻前开始，团队席位也有对应条件。",
-        "符合条件者在「设置 → 用量」手动使用重置，截止 12 月 25 日 15:59，同时清除 5 小时和周用量，不改变正常刷新时刻。",
-        "适用于 Claude 网页、桌面、移动端及 Claude Code 的订阅用量；不适用 API 或付费用量积分，Pro 的 Fable 用量不享受半扣。官方 X：https://x.com/ClaudeDevs/status/2135099285721289000；Boris 原帖：https://x.com/bcherny/status/2135104183485501802"
+        "首次让一个项目联系另一个项目时，需要用户许可；可在项目设置关闭通信。",
+        "并行任务会更快消耗订阅用量，并不是多开项目就能获得额外独立额度。"
       ],
-      "source": "官网 · Claude 帮助中心；官方 X · @ClaudeDevs；个人 X · Boris Cherny @bcherny（镜像核对）",
-      "time": "12/22 03:00 生效；12/25 15:59 重置截止；01/04 08:00 活动结束",
-      "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+      "source": "官网 · Claude 更新日志",
+      "time": "12/22（公告，未注明时刻）",
+      "url": "https://claude.com/changelog/projects-can-message-each-other",
       "hot": true
     },
     {
-      "id": "20261222-claude-56",
+      "id": "20261223-dot-meeting",
       "category": "AI 动态",
-      "tag": "模型与创作",
-      "title": "Claude Opus 5.6、Sonnet 5.6 上线，Pro 可试 3D Builds",
-      "summary": "两个模型均已开放给 Claude 付费方案，Sonnet 5.6 成为免费版默认模型。Anthropic 强调编码、视觉理解和分析提升；视频演示是模型写代码渲染，不是原生视频生成。",
+      "tag": "功能更新",
+      "title": "Dot 开始推出会议跟随与自动纪要，暂不含 Plus",
+      "summary": "OpenAI 更新日志披露，在参会方同意后，Dot 可以使用电脑音频转录会议、回答会议相关问题并整理行动项，结束时将纪要保存至 ChatGPT Space。",
       "bullets": [
-        "Claude API 标准价与上一代相同：Opus 每百万输入／输出 token 为 4／20 美元，Sonnet 为 2／10 美元。API 计费与 Pro 订阅分开。",
-        "Claude 3D Builds 在 Pro、Max、Ultra 开放 Beta，可描述、修改并导出 3D 模型用于制作或打印；这是早期设计工具，演示不是制造或强度验证。https://claude.com/resources/articles/claude-3d-builds",
-        "此前预告的 LLM 预训练研究限制已随模型上线；Anthropic 称不针对日常编程或一般机器学习。"
+        "首批支持符合条件的 Business、Enterprise macOS 桌面用户；Enterprise 需管理员启用。未宣布 Plus 开放或新额度。"
       ],
-      "source": "官网 · Anthropic 发布与 Claude 产品公告",
-      "time": "12/21（Anthropic 官网所列日期，未注明时区和时刻）",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "hot": true
+      "source": "官网 · OpenAI 帮助中心",
+      "time": "12/22（公告，未注明时刻）",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     {
-      "id": "20261222-openai-voyager",
+      "id": "20261223-deepmind-oversight",
       "category": "AI 动态",
-      "tag": "限量预览",
-      "title": "OpenAI 推出 Voyager，GPT‑Ada 只向受邀合作方预览",
-      "summary": "GPT‑Ada 是 Voyager 首个模型。合作伙伴可通过 Codex、API 或合作平台使用；不是 ChatGPT Plus 现有模型，也不是公开开放的 API。未核实新的常规 Codex 额度重置。",
+      "tag": "智能体安全",
+      "title": "DeepMind 披露 AI 智能体实时安全监督的初步评估",
+      "summary": "在执行命令、读取文件等动作之前，以规则检查配合有选择的 AI 判断，减少来自网页、文档等外部内容的恶意指令影响。",
       "bullets": [
-        "OpenAI 展示了可编辑的 3D 场景与芯片设计案例：其 RISC‑V 核在仿真中启动 Linux，未据此证明芯片已流片或实测。3D 场景案例也不等于独立世界模型上线。",
-        "研究团队报告用 GPT‑Ada 推进宇宙学和粒子物理模拟，两项工作仍是预印本，未经过同行评审。https://openai.com/index/gpt-ada-physics/",
-        "官方 X 原帖：https://x.com/OpenAI/status/2135014448427565210"
+        "技术白皮书报告内部测试中，加入监督系统后，10 次自适应攻击尝试的成功率由 18.2% 降到 10.2%；仍有失败可能，不代表免疫提示注入。",
+        "官方 X 于北京时间 12/22 22:18 公布：https://x.com/GoogleDeepMind/status/2135379373309960493 。未发现新的 Gemini 订阅价格或额度调整。"
       ],
-      "source": "官网 · OpenAI Voyager 与物理研究公告；官方 X · @OpenAI（镜像核对）",
-      "time": "12/21 22:08（官方 X 公告）",
-      "url": "https://openai.com/index/voyager/",
-      "hot": true
+      "source": "官网 · Google DeepMind 博客及技术白皮书；官方 X · @GoogleDeepMind（镜像核对）",
+      "time": "12/22 22:18（官方 X）",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
     },
     {
-      "id": "20261222-antigravity-mobile",
+      "id": "20261223-muse-network",
       "category": "AI 动态",
-      "tag": "移动端",
-      "title": "Google Antigravity 上线移动端，可开云任务或接管桌面会话",
-      "summary": "移动端开始推出，可启动 Google 托管的 Remote Agents，也可配对电脑查看进度、审核差异、批准操作和继续指挥任务。",
+      "tag": "协作功能",
+      "title": "Meta Muse 支持跨用户智能体协作与共享空间",
+      "summary": "补报此前未纳入的 Muse Network：用户可邀请他人建立连接，允许双方的 Muse 协调安排、项目和后续事项，也可以共享空间。",
       "bullets": [
-        "要求 Android 14+、iOS/iPadOS 26+；个人 Google 账号可用。符合条件的 Workspace 账号先支持 Android，iOS 尚待开放。",
-        "云任务无需让本机在线；远控本机会话需要已配对电脑在线。Pro、Ultra 的云任务上限更高，此次未见新的具体额度数值。",
-        "官方 X 原帖：https://x.com/antigravity/status/2135071849931559109；设备条件：https://antigravity.google/product/antigravity-mobile/"
+        "Meta 称连接采用加密通道，用户可以控制共享范围；超出许可的信息默认先征求同意。官方称会在 Muse 已提供服务的地区开放。",
+        "个人 X：Alexandr Wang 宣传共享空间：https://x.com/alexandr_wang/status/2135113878472101908 。未公布免费版专属可用性、视频生成额度或重置调整。"
       ],
-      "source": "官网 · Google Antigravity 博客和产品页；官方 X · @antigravity（镜像核对）",
-      "time": "12/22 01:56（官方 X 公告）",
-      "url": "https://antigravity.google/blog/antigravity-mobile/"
+      "source": "官网 · Meta 新闻稿；个人 X · Alexandr Wang @alexandr_wang（镜像核对）",
+      "time": "12/22 04:43（个人 X，共享空间；补报）",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
     },
     {
-      "id": "20261222-taichu-embodied",
+      "id": "20261223-kimi-flash",
       "category": "AI 动态",
       "tag": "国内 AI",
-      "title": "紫东太初开放 4B 具身模型，公开训练代码与仿真评测",
-      "summary": "ZDTaichu5.1‑4B 接受图像、视频和文本，面向空间理解及多步骤机器人操作。项目仓库列出基础权重、训练数据及四套仿真评测环境。",
+      "title": "Kimi K3.2 Flash 上线，API 与开放权重仍待发布",
+      "summary": "月之暗面首次发布 Flash 系列轻量模型，支持 100 万 token 上下文及图片、视频输入；较高难度任务仍建议 K3.1 Pro。",
       "bullets": [
-        "团队自测的 14 项通用视觉／空间评测均分为 71.06，同表上一代 9B 模型为 69.36；这是基准均分，不是真机任务成功率。",
-        "发布方展示了双臂机器人的真机操作，但仓库注明真机部署脚本尚待补齐，不能据演示推断跨设备泛化已经独立验证。"
+        "官网称在网页、App、Kimi Work 和 Kimi Code 陆续提供，最长需要 12 小时覆盖用户。",
+        "计划 API 价格为每百万 token 输入 ¥2、输出 ¥8、缓存命中 ¥0.04；尚未开放 API 与权重，不能按已可调用理解。https://www.kimi.com/resources/kimi-k3-2-flash-pricing"
       ],
-      "source": "官方项目仓库 · Taichu-AI；发布日参考证券时报",
-      "time": "12/21（发布）",
-      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+      "source": "官网 · Kimi 技术博客、定价说明",
+      "time": "12/22（公告）",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "hot": true
     },
     {
-      "id": "20261222-infineon-resonac",
-      "category": "宽禁带半导体",
-      "tag": "国际产业",
-      "title": "英飞凌与 Resonac 签订多年 200 mm SiC 外延材料供货协议",
-      "summary": "德国英飞凌与日本 Resonac 宣布签署多年供货协议，为英飞凌从 150 mm 转向 200 mm SiC 制造补充外延材料来源。供应链动作与器件性能进展是两回事。",
+      "id": "20261223-mistral-discovery",
+      "category": "AI 动态",
+      "tag": "AI 科研",
+      "title": "Mistral 成立 Discovery 科研团队，聚焦物理模拟与开放科研",
+      "summary": "新团队联合领域科学家、AI 研究员和工程师，计划推进量子多体、分子与材料等体系的机器学习模拟，并建设开放科研工具。",
       "bullets": [
-        "协议标的是 200 mm SiC 外延材料；公告未给出供货量、价格、具体交付日、缺陷密度或量产良率，不能据此判断转产已完成。"
+        "与巴黎综合理工学院合作的两篇相关预印本探索量子材料或原子气体动力学学习：https://arxiv.org/abs/2612.08449 与 https://arxiv.org/abs/2612.15105 。预印本不等于经同行评审的突破。",
+        "成立团队是新进展；并非当天发布新的通用科学基础模型或证明所有未来工具全部开源。"
       ],
-      "source": "企业官网 · Infineon 新闻稿（企业自述）",
-      "time": "12/21（公司公告）",
-      "url": "https://www.infineon.com/press-release/2026/infpr202612-043"
+      "source": "官网 · Mistral AI 公告",
+      "time": "12/22（公告，未注明时刻）",
+      "url": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+      "id": "20261223-ga2o3-arpes",
+      "category": "宽禁带半导体",
+      "tag": "国际论文",
+      "title": "β-Ga₂O₃ 表面二维电子系统的有效质量随载流子密度异常增大",
+      "summary": "日本东北大学等合作团队的 Communications Materials 正式论文用微区角分辨光电子能谱（ARPES）研究原位电子掺杂的高纯 β-Ga₂O₃ 解理表面（带隙约 4.7 eV）。",
+      "bullets": [
+        "Fig. 3：面密度约 2.9×10¹³ cm⁻² 时，拟合有效质量为 0.23±0.01 mₑ；在约 1.0×10¹⁴ cm⁻² 高密度下为 0.48±0.02 mₑ，相较 DFT 带质量 0.26 mₑ 明显增大。",
+        "自洽 Poisson–Schrödinger 模型估计电子约束在表面下约 1.2 nm，局域场约 18 MV/cm。它不是直接测得的场，也不是器件击穿纪录。作者尚不能唯一判定质量增强的微观起因。",
+        "价值：为 UWBG 表面/界面载流子及强场输运模型提供能带测量参照；没有给出实际晶体管迁移率或可靠性性能。此前有 arXiv:2507.16137，本次是期刊正式发表。"
+      ],
+      "source": "期刊正式发表 · Communications Materials；Ryu Yukawa 等",
+      "time": "12/22（发表）",
+      "url": "https://doi.org/10.1038/s43246-026-01468-4",
+      "hot": true
+    },
+    {
+      "id": "20261223-yuanjie-order",
+      "category": "国内半导体产业与就业",
+      "tag": "订单需求",
+      "title": "源杰科技披露约 24.60 亿元大功率激光器芯片新订单",
+      "summary": "陕西源杰半导体收到 C 客户的采购订单，金额约 24.60 亿元人民币（不含税，美元计价）。公开披露时间为 12 月 22 日晚，正式公告落款 23 日。",
+      "bullets": [
+        "公司指出交付和收入确认受产能爬坡、订单变化、汇率等影响；订单金额不等于当期营收。",
+        "就业观察：光电半导体的外延、器件研发、制造良率与测试验证值得关注，但该订单不能证明公司已增加具体招聘名额，也不代表整个行业的招聘趋势。"
+      ],
+      "source": "交易所披露 · 公司公告（巨潮资讯原件）；12/22 晚披露由每日经济新闻核实",
+      "time": "12/22 晚（公开披露）；12/23（公告落款）",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225739295.PDF",
+      "hot": true
+    },
+    {
+      "id": "20261223-aisen-nantong",
+      "category": "国内半导体产业与就业",
+      "tag": "产能布局",
+      "title": "艾森股份南通集成电路材料基地取得工业用地",
+      "summary": "公司公告确认子公司以约 5717 万元取得南通约 10.59 万平方米工业用地，原规划投资 20 亿元、建设年产 2.3 万吨电子材料的生产线，分两期。",
+      "bullets": [
+        "原计划包含光刻胶、配套树脂、电镀液及高纯试剂；本次新变化是土地合同签署，并非新增 20 亿元投资或已经投产。合同要求 2027/7/31 前开工、2030/1/31 前竣工。",
+        "就业观察：后续可跟踪临近建设、投产时的化学材料研发、工艺、质控岗位；当前公告不含新增用工或薪酬数量。"
+      ],
+      "source": "公司公告全文 · 艾森股份（新浪财经转载；上交所公告目录核对）",
+      "time": "12/22（公告日期）",
+      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12773984&stockid=688720"
     }
   ]
 }
