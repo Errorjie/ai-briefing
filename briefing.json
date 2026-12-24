@@ -1,10 +1,10 @@
 {
   "edition": "每日简报",
-  "archiveId": "2026-12-23",
-  "date": "2026-12-23",
-  "weekday": "星期三",
-  "updatedAt": "08:03",
-  "headlineSummary": "Claude Pro 新增项目间通信，Dot 企业版会议纪要；Google 发布智能体安全评估，Muse 协作网络补报，Kimi Flash 上线。β-Ga₂O₃ 表面二维电子有效质量异常增强；新增产业就业板块追踪源杰光芯片订单及艾森南通材料基地进展。",
+  "archiveId": "2026-12-24",
+  "date": "2026-12-24",
+  "weekday": "星期四",
+  "updatedAt": "08:02",
+  "headlineSummary": "OpenAI 深入展示 GPT‑Ada 可编辑三维动画、更新 Codex CLI；Claude Code 创建者分享项目式工作流，Meta 与 Google 未核实重大更新。国内物原科技展示统一物理仿真。宽禁带关注 GaN 射频合作、专利诉讼进展；国内产业关注特色工艺、测试设备与光通信芯片投资。",
   "metrics": [
     {
       "label": "精选条目",
@@ -22,162 +22,164 @@
   "sections": [
     {
       "title": "AI 动态",
-      "summary": "OpenAI、Anthropic、Google 有产品或研究更新，Meta 新协作功能补报；未核实 Codex 新额外重置、Claude Pro 新额度变化或 Muse 免费版视频额度调整。国内关注 Kimi，另有 Mistral 科研团队。直访 X 受限，部分官方/个人账号与原帖通过公开镜像核对，覆盖不完整。",
+      "summary": "OpenAI 发布 GPT‑Ada 三维动画新演示与 Codex CLI 更新；Anthropic 个人 X 有新工作流分享，未见重大产品或额度新调整。Meta Muse、Google 未核实重大新模型、创作功能、价格或额度变化。国内关注统一物理仿真模型 TensorAxiom。Tibo 回复与各家官方/重要个人 X 已尝试查阅，Brave 与云端直访受限；公开镜像覆盖部分账号，未核实 Codex 新额外重置或 Muse 免费版新视频限额。",
       "itemIds": [
-        "20261223-claude-projects",
-        "20261223-dot-meeting",
-        "20261223-deepmind-oversight",
-        "20261223-muse-network",
-        "20261223-kimi-flash",
-        "20261223-mistral-discovery"
+        "20261224-ada-animation",
+        "20261224-codex-cli",
+        "20261224-boris-workflow",
+        "20261224-tensoraxiom"
       ]
     },
     {
       "title": "宽禁带半导体",
-      "summary": "国际方面 β-Ga₂O₃ 表面二维电子系统正式论文值得关注；国内未核实达到门槛的新宽禁带成果，其他凝聚态方向未核实达到高门槛的新突破。",
+      "summary": "国内关注 GaN 射频研究合作，国际关注 Navitas 与 Wolfspeed 知识产权程序进展（略早于窗口补报）。国内和国际均未核实达到门槛的新材料/器件性能论文或纪录，凝聚态未核实达到高门槛的新突破。",
       "itemIds": [
-        "20261223-ga2o3-arpes"
+        "20261224-fangda-gan",
+        "20261224-navitas-wolfspeed"
       ]
     },
     {
       "title": "国内半导体产业与就业",
-      "summary": "首期：光芯片订单与电子材料基地取得实质进展，均属市场信号而非直接招聘证据。未核实符合门槛的新增博士招聘、裁员或薪资统计。",
+      "summary": "上海特色工艺研发、武汉国产自动测试设备及厦门光通信芯片并购出现具体资金安排；尚无已核实新增博士招聘、薪资趋势或裁员数量。资本和资金安排只是就业观察的先行指标。",
       "itemIds": [
-        "20261223-yuanjie-order",
-        "20261223-aisen-nantong"
+        "20261224-huahong",
+        "20261224-jingce",
+        "20261224-yixin"
       ]
     }
   ],
   "items": [
     {
-      "id": "20261223-claude-projects",
+      "id": "20261224-ada-animation",
       "category": "AI 动态",
-      "tag": "功能更新",
-      "title": "Claude Pro 开始测试项目间互相通信",
-      "summary": "Claude 应用的 Pro、Max、Ultra 可在 Beta 中让不同 Project 互相询问、交换任务所需信息。多个线程可并行处理子任务。",
+      "tag": "3D 创作",
+      "title": "OpenAI 深入展示 GPT‑Ada 的可编辑三维动画",
+      "summary": "继 Voyager 受邀预览之后，OpenAI 展示艺术家与 GPT‑Ada 共同创作的可编辑动画：模型编写代码并使用专业 3D 工具，生成角色、场景、摄像机和材质，艺术家可分别修改。",
       "bullets": [
-        "首次让一个项目联系另一个项目时，需要用户许可；可在项目设置关闭通信。",
-        "并行任务会更快消耗订阅用量，并不是多开项目就能获得额外独立额度。"
+        "官方演示包括连续布料物理模拟（围巾由 7,488 个关联模拟点构成），以及与动作同步的音效；这些是制作工作流示例，不代表模型原生逐帧生成视频或已经独立验证通用物理准确性。",
+        "官方 X 原帖：https://x.com/OpenAI/status/2135793003688288338 。这是 Voyager 的新演示，并非 GPT‑Ada 向 Plus 或公开 API 开放。"
       ],
-      "source": "官网 · Claude 更新日志",
-      "time": "12/22（公告，未注明时刻）",
-      "url": "https://claude.com/changelog/projects-can-message-each-other",
+      "source": "官网 · OpenAI《Animating worlds》；官方 X · @OpenAI（镜像核对）",
+      "time": "12/24 01:41（官方 X 公告）",
+      "url": "https://openai.com/index/animating-worlds/",
       "hot": true
     },
     {
-      "id": "20261223-dot-meeting",
+      "id": "20261224-codex-cli",
       "category": "AI 动态",
-      "tag": "功能更新",
-      "title": "Dot 开始推出会议跟随与自动纪要，暂不含 Plus",
-      "summary": "OpenAI 更新日志披露，在参会方同意后，Dot 可以使用电脑音频转录会议、回答会议相关问题并整理行动项，结束时将纪要保存至 ChatGPT Space。",
+      "tag": "工具更新",
+      "title": "Codex CLI 0.180.0：命令行推理与长任务控制增强",
+      "summary": "正式更新日志列出非交互 exec 与 review 的 --effort 参数，本地运行还能控制输出详细度、服务层级、审批方式、网页搜索和记忆读取。",
       "bullets": [
-        "首批支持符合条件的 Business、Enterprise macOS 桌面用户；Enterprise 需管理员启用。未宣布 Plus 开放或新额度。"
+        "交互终端及 codex exec 可追踪长时间 MCP 任务的进度直至完成；运行中可切换会话。符合条件的 workspace-write 会话默认使用自动审批审查，仍遵从显式设置及组织策略。",
+        "此次为 CLI 版本更新，不是新模型或订阅额度调整；未核实新的 Plus 临时重置。"
       ],
-      "source": "官网 · OpenAI 帮助中心",
-      "time": "12/22（公告，未注明时刻）",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      "source": "官方项目 · OpenAI Codex CLI release；官网 · ChatGPT Learn 更新日志",
+      "time": "12/23（版本发布日）",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
     },
     {
-      "id": "20261223-deepmind-oversight",
+      "id": "20261224-boris-workflow",
       "category": "AI 动态",
-      "tag": "智能体安全",
-      "title": "DeepMind 披露 AI 智能体实时安全监督的初步评估",
-      "summary": "在执行命令、读取文件等动作之前，以规则检查配合有选择的 AI 判断，减少来自网页、文档等外部内容的恶意指令影响。",
+      "tag": "个人实践",
+      "title": "Claude Code 创建者分享新的项目式编码工作流",
+      "summary": "Boris Cherny 在 X 称现在约 95% 的工作在桌面端 Projects，其余主要通过 Slack 的 Tag 完成；相比过去在多个终端和 Git checkout 间切换，他更常把较大任务交给项目编排子智能体。",
       "bullets": [
-        "技术白皮书报告内部测试中，加入监督系统后，10 次自适应攻击尝试的成功率由 18.2% 降到 10.2%；仍有失败可能，不代表免疫提示注入。",
-        "官方 X 于北京时间 12/22 22:18 公布：https://x.com/GoogleDeepMind/status/2135379373309960493 。未发现新的 Gemini 订阅价格或额度调整。"
+        "入口在 Claude 桌面应用 Code 标签页新建 Project。他描述的是个人工作方式而非对所有用户的效率测试。",
+        "这不是新订阅权益或额外用量预告；昨天已报过项目间通信 Beta，此处为新发布的个人使用经验。"
       ],
-      "source": "官网 · Google DeepMind 博客及技术白皮书；官方 X · @GoogleDeepMind（镜像核对）",
-      "time": "12/22 22:18（官方 X）",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      "source": "重要个人 X · Boris Cherny @bcherny（Claude Code 创建者，镜像核对）",
+      "time": "12/24 03:36（个人 X）",
+      "url": "https://x.com/bcherny/status/2135821783450460597"
     },
     {
-      "id": "20261223-muse-network",
-      "category": "AI 动态",
-      "tag": "协作功能",
-      "title": "Meta Muse 支持跨用户智能体协作与共享空间",
-      "summary": "补报此前未纳入的 Muse Network：用户可邀请他人建立连接，允许双方的 Muse 协调安排、项目和后续事项，也可以共享空间。",
-      "bullets": [
-        "Meta 称连接采用加密通道，用户可以控制共享范围；超出许可的信息默认先征求同意。官方称会在 Muse 已提供服务的地区开放。",
-        "个人 X：Alexandr Wang 宣传共享空间：https://x.com/alexandr_wang/status/2135113878472101908 。未公布免费版专属可用性、视频生成额度或重置调整。"
-      ],
-      "source": "官网 · Meta 新闻稿；个人 X · Alexandr Wang @alexandr_wang（镜像核对）",
-      "time": "12/22 04:43（个人 X，共享空间；补报）",
-      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
-    },
-    {
-      "id": "20261223-kimi-flash",
+      "id": "20261224-tensoraxiom",
       "category": "AI 动态",
       "tag": "国内 AI",
-      "title": "Kimi K3.2 Flash 上线，API 与开放权重仍待发布",
-      "summary": "月之暗面首次发布 Flash 系列轻量模型，支持 100 万 token 上下文及图片、视频输入；较高难度任务仍建议 K3.1 Pro。",
+      "title": "物原科技发布 TensorAxiom，探索统一物理仿真基础模型",
+      "summary": "团队用八类基础物理机制构建超过 1 亿个模拟样本进行预训练，再适配不同物理任务；官网展示半导体封装热场、光刻衍射、流体等 12 个领域、30 项任务。",
       "bullets": [
-        "官网称在网页、App、Kimi Work 和 Kimi Code 陆续提供，最长需要 12 小时覆盖用户。",
-        "计划 API 价格为每百万 token 输入 ¥2、输出 ¥8、缓存命中 ¥0.04；尚未开放 API 与权重，不能按已可调用理解。https://www.kimi.com/resources/kimi-k3-2-flash-pricing"
+        "团队自测：30 项任务逐项相对 L2 误差均低于从零训练与 GeoPT，逐任务误差降幅中位数 39.30%。一例推理在 8 张 H100 上用 45.25 秒，论文中 OpenFOAM 对照约 40 小时（1,536 CPU 核），硬件不同且不含模型训练成本，不是所有任务的通用千倍保证。",
+        "PCB 热成像例：同一图像部分数据校准后另留出 1,292 点，平均绝对误差 0.072°C；尚不能代表独立设备、不同工况的泛化验证。",
+        "意义：可能加快热场与工程迭代，配合 CAD 生成构成设计—模拟—优化闭环；尚未核实公开权重、API/价格和独立复现，不能据此替代 TCAD 或真实器件实验。"
       ],
-      "source": "官网 · Kimi 技术博客、定价说明",
-      "time": "12/22（公告）",
-      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "source": "官网 · TensorWorld 技术报告（发布方自测，非同行评审）",
+      "time": "12/23（官网日期）",
+      "url": "https://www.tensorworld.com/blog/axiom/v1.0/",
       "hot": true
     },
     {
-      "id": "20261223-mistral-discovery",
-      "category": "AI 动态",
-      "tag": "AI 科研",
-      "title": "Mistral 成立 Discovery 科研团队，聚焦物理模拟与开放科研",
-      "summary": "新团队联合领域科学家、AI 研究员和工程师，计划推进量子多体、分子与材料等体系的机器学习模拟，并建设开放科研工具。",
-      "bullets": [
-        "与巴黎综合理工学院合作的两篇相关预印本探索量子材料或原子气体动力学学习：https://arxiv.org/abs/2612.08449 与 https://arxiv.org/abs/2612.15105 。预印本不等于经同行评审的突破。",
-        "成立团队是新进展；并非当天发布新的通用科学基础模型或证明所有未来工具全部开源。"
-      ],
-      "source": "官网 · Mistral AI 公告",
-      "time": "12/22（公告，未注明时刻）",
-      "url": "https://mistral.ai/news/mistral-discovery/"
-    },
-    {
-      "id": "20261223-ga2o3-arpes",
+      "id": "20261224-fangda-gan",
       "category": "宽禁带半导体",
-      "tag": "国际论文",
-      "title": "β-Ga₂O₃ 表面二维电子系统的有效质量随载流子密度异常增大",
-      "summary": "日本东北大学等合作团队的 Communications Materials 正式论文用微区角分辨光电子能谱（ARPES）研究原位电子掺杂的高纯 β-Ga₂O₃ 解理表面（带隙约 4.7 eV）。",
+      "tag": "国内合作",
+      "title": "方大炭素与中科院半导体所签约开展 GaN 射频器件研究",
+      "summary": "12 月 23 日兰州签约，合作面向高频大功率 GaN RF 器件和前沿基础研究；另与中科院兰州化物所就炭材料及人才培养等开展合作。",
       "bullets": [
-        "Fig. 3：面密度约 2.9×10¹³ cm⁻² 时，拟合有效质量为 0.23±0.01 mₑ；在约 1.0×10¹⁴ cm⁻² 高密度下为 0.48±0.02 mₑ，相较 DFT 带质量 0.26 mₑ 明显增大。",
-        "自洽 Poisson–Schrödinger 模型估计电子约束在表面下约 1.2 nm，局域场约 18 MV/cm。它不是直接测得的场，也不是器件击穿纪录。作者尚不能唯一判定质量增强的微观起因。",
-        "价值：为 UWBG 表面/界面载流子及强场输运模型提供能带测量参照；没有给出实际晶体管迁移率或可靠性性能。此前有 arXiv:2507.16137，本次是期刊正式发表。"
+        "据现场报道，企业希望结合石墨热场、散热材料等半导体配套材料能力与科研院所研发，实现成果转化。",
+        "目前只是合作协议，未公布具体 GaN 外延/结构、频率、功率密度、结温、可靠性等实验数据，也未公布项目金额、研发岗位数量或产线投产信息。"
       ],
-      "source": "期刊正式发表 · Communications Materials；Ryu Yukawa 等",
-      "time": "12/22（发表）",
-      "url": "https://doi.org/10.1038/s43246-026-01468-4",
+      "source": "每日甘肃网 · 签约现场报道及企业表述（非论文）；证券时报同日报道",
+      "time": "12/23 18:24（报道；签约在当日）",
+      "url": "https://gansu.gansudaily.com.cn/system/2026/12/23/031478178.shtml",
       "hot": true
     },
     {
-      "id": "20261223-yuanjie-order",
-      "category": "国内半导体产业与就业",
-      "tag": "订单需求",
-      "title": "源杰科技披露约 24.60 亿元大功率激光器芯片新订单",
-      "summary": "陕西源杰半导体收到 C 客户的采购订单，金额约 24.60 亿元人民币（不含税，美元计价）。公开披露时间为 12 月 22 日晚，正式公告落款 23 日。",
+      "id": "20261224-navitas-wolfspeed",
+      "category": "宽禁带半导体",
+      "tag": "国际产业",
+      "title": "Navitas 称 Wolfspeed 专利诉讼暂停，五项专利进入复审",
+      "summary": "Navitas 公告称，美国专利商标局同意对涉诉的五项专利分别重新审查，美国特拉华州联邦地区法院在等待复审结果期间暂停相关诉讼。",
       "bullets": [
-        "公司指出交付和收入确认受产能爬坡、订单变化、汇率等影响；订单金额不等于当期营收。",
-        "就业观察：光电半导体的外延、器件研发、制造良率与测试验证值得关注，但该订单不能证明公司已增加具体招聘名额，也不代表整个行业的招聘趋势。"
+        "这是宽禁带功率器件知识产权竞争的新程序进展，非专利已经被撤销、侵权已经裁定或产品已解禁；未独立核对全部法院命令及专利复审档案。",
+        "原始公告略早于本期 24 小时窗口，因前一期未收录且对行业有意义作补报。"
       ],
-      "source": "交易所披露 · 公司公告（巨潮资讯原件）；12/22 晚披露由每日经济新闻核实",
-      "time": "12/22 晚（公开披露）；12/23（公告落款）",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225739295.PDF",
+      "source": "企业新闻稿 · Navitas 经 GlobeNewswire 发布（诉讼一方陈述）",
+      "time": "12/23 05:05（公告；补报）",
+      "url": "https://www.globenewswire.com/en/news-release/2026/12/22/3426441/0/en/wolfspeed-patent-infringement-lawsuit-against-navitas-paused-for-patent-office-reexaminations.html"
+    },
+    {
+      "id": "20261224-huahong",
+      "category": "国内半导体产业与就业",
+      "tag": "研发投入",
+      "title": "华虹宏力批准约 75.01 亿元募集资金增资安排",
+      "summary": "12 月 23 日董事会通过向上海华力微增资 38.56 亿元，以及向华虹宏力上海增资 36.45 亿元，均为已筹集资金的内部使用安排。",
+      "bullets": [
+        "华力微方面：技术升级改造项目计划使用约 32.95 亿元，特色工艺研发及产业化项目约 5.62 亿元；另一子公司增资用于日常经营。",
+        "就业观察：上海特色工艺、工艺集成、制造设备与测试平台后续需求值得关注；这不是额外新募资、产能即刻增加或新增岗位的证明。"
+      ],
+      "source": "公司公告全文 · 华虹宏力（新浪财经转载；上交所公告目录核对）",
+      "time": "12/23（董事会、晚间披露）；12/24（公告落款）",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80173912&gather=1&id=12778022",
       "hot": true
     },
     {
-      "id": "20261223-aisen-nantong",
+      "id": "20261224-jingce",
       "category": "国内半导体产业与就业",
-      "tag": "产能布局",
-      "title": "艾森股份南通集成电路材料基地取得工业用地",
-      "summary": "公司公告确认子公司以约 5717 万元取得南通约 10.59 万平方米工业用地，原规划投资 20 亿元、建设年产 2.3 万吨电子材料的生产线，分两期。",
+      "tag": "测试设备",
+      "title": "武汉精鸿拟增资 2.5 亿元，拓展国产半导体自动测试设备",
+      "summary": "精测电子控股子公司武汉精鸿于 12 月 23 日签署增资及股东协议，引入小米智造基金与中电科（苏州）人工智能产业基金。",
       "bullets": [
-        "原计划包含光刻胶、配套树脂、电镀液及高纯试剂；本次新变化是土地合同签署，并非新增 20 亿元投资或已经投产。合同要求 2027/7/31 前开工、2030/1/31 前竣工。",
-        "就业观察：后续可跟踪临近建设、投产时的化学材料研发、工艺、质控岗位；当前公告不含新增用工或薪酬数量。"
+        "新增注册资本合计 3,750 万元，认缴价格每元注册资本约 6.6667 元，对应总增资约 2.5 亿元；完成后精测电子仍控股 56%，两家新投资者分别持股 8% 和 4%。",
+        "主要方向是 ATE 自动测试设备，涉及晶圆电测（CP）、老化（BI）、最终测试（FT）。可关注电测仪器、测试算法、可靠性验证与平台研发，但协议不代表增资实缴已完成，未公告招聘人数。"
       ],
-      "source": "公司公告全文 · 艾森股份（新浪财经转载；上交所公告目录核对）",
-      "time": "12/22（公告日期）",
-      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12773984&stockid=688720"
+      "source": "公司公告全文 · 精测电子（中财网转载）",
+      "time": "12/23（签署协议、董事会审议）",
+      "url": "https://cfi.net.cn/p20261223002650.html",
+      "hot": true
+    },
+    {
+      "id": "20261224-yixin",
+      "category": "国内半导体产业与就业",
+      "tag": "并购整合",
+      "title": "英集芯拟取得厦门亿芯源 65% 股权，拓展光通信芯片",
+      "summary": "12 月 23 日董事会审议通过，深圳英集芯计划组合协议转让、公开进场交易及定向资本公积转增，获得厦门亿芯源控股权。",
+      "bullets": [
+        "若取得公开进场交易的相关股权，交易对价约 6.48 亿元；未取得时约 5.88 亿元。标的主要从事高速光通信芯片等研发销售。",
+        "尚需完成股权解除冻结、公开进场交易、工商变更等程序，存在交割延期可能。可留意光通信模拟/RF 电路、光电芯片测试与设计团队整合，但无已确认的扩招或裁员安排。"
+      ],
+      "source": "公司公告全文 · 英集芯（新浪财经转载）",
+      "time": "12/23（董事会、晚间披露）；12/24（公告落款）",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82587657&gather=1&id=12778619"
     }
   ]
 }
