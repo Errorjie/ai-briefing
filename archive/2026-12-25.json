@@ -1,0 +1,161 @@
+{
+  "edition": "每日简报",
+  "archiveId": "2026-12-25",
+  "date": "2026-12-25",
+  "weekday": "星期五",
+  "updatedAt": "08:06",
+  "headlineSummary": "OpenAI 推出专门的 Sound 音频生成；Google 与 Anthropic 更新 AI 科研工作，腾讯 Hy4.1 flash 开放权重。宽禁带关注氧化镓探测器；国内产业关注设备零部件整合与光模块投资。未核实新的 Codex 重置或 Muse 免费额度调整。",
+  "metrics": [
+    {
+      "label": "精选条目",
+      "value": "7"
+    },
+    {
+      "label": "简报板块",
+      "value": "3"
+    },
+    {
+      "label": "预计阅读",
+      "value": "4 min"
+    }
+  ],
+  "sections": [
+    {
+      "title": "AI 动态",
+      "summary": "OpenAI 上线专用音频生成，Tibo 已公开转发，未核实新 Codex 额度重置。Anthropic 量子拓扑形式化研究（略早补报）与 Google 医疗 AI 评估值得关注，未见两家新套餐或额度变更；Meta Muse 未核实重大新模型、创作功能或免费限额变化。国内关注腾讯 Hy4.1 flash。Mac 未能连接，云 X 直访 403；镜像核对 Tibo、Boris、Alexandr Wang、Demis Hassabis 及多家官方账号，部分 X/官网覆盖受限。",
+      "itemIds": [
+        "20261225-sound",
+        "20261225-gemini-medicine",
+        "20261225-anthropic-lean",
+        "20261225-hy41"
+      ]
+    },
+    {
+      "title": "宽禁带半导体",
+      "summary": "国内关注氧化镓辐射探测器院方新报道，论文此前发表，未重复已报条目。国内外暂未核实其他达到门槛的新材料/器件性能或产线进展；国际与凝聚态检索未核实达到门槛的突破。",
+      "itemIds": [
+        "20261225-ga2o3-detector"
+      ]
+    },
+    {
+      "title": "国内半导体产业与就业",
+      "summary": "苏州—沈阳设备石英材料并购与湖北鄂州光模块扩产出现具体公告。仍无已核实新增博士招聘规模、裁员或薪酬趋势，不将计划产能视为已到岗人数。",
+      "itemIds": [
+        "20261225-kema",
+        "20261225-huilv"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "20261225-sound",
+      "category": "AI 动态",
+      "tag": "声音生成",
+      "title": "ChatGPT 与 Codex 新增专用 Sound 音频生成能力",
+      "summary": "以文本生成并组合立体声音效、环境声、器乐配乐及合成语音，可在游戏、视频与动画项目中安排声音出现的时刻。GPT‑6.3 Astra 能结合场景视觉和听觉信息辅助同步，但实际音频由专门的生成模型产生。",
+      "bullets": [
+        "网页和桌面端付费方案（Go、Plus 等）全球逐步开放；ChatGPT 需使用 Work 较高推理模式，Instant 不支持；目前无该能力的公开 API。",
+        "额度有限，官方未公布具体生成次数或额外重置信息；不支持独立歌曲、演唱、克隆声音或把上传录音作为生成输入。",
+        "官方 X 原帖 https://x.com/OpenAIDevs/status/2135893530501685493 。Tibo 08:24 转发介绍并提及重置按钮音效，这是玩笑式示例，不是额度重置通知。原帖 https://x.com/thsottiaux/status/2135894450614550969 。"
+      ],
+      "source": "官网 · OpenAI Help Center、Sound System Card；官方 X @OpenAIDevs；重要个人 X · Tibo @thsottiaux（镜像核对）",
+      "time": "12/24 08:21（官方 X）；08:24（Tibo）",
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "hot": true
+    },
+    {
+      "id": "20261225-gemini-medicine",
+      "category": "AI 动态",
+      "tag": "AI 科研",
+      "title": "Google 公布 Gemini 4 医疗推理及智能体评估",
+      "summary": "研究团队在 12 套基准、11,359 项任务上测试 Neon、Carbon、Helium、Hydrogen，涉及影像、医疗记录、临床推理和软件操作；同时报告六项合作案例。",
+      "bullets": [
+        "论文 Fig.1：最高推理档位时 Gemini 4 系列在 10/12 基准领先；Neon 与 Helium 的估算 API 成本分别约为 Opus 5.5 的 1/2.6 与 1/6.1，Helium 与 Opus 5.5 的准确率差异不显著。",
+        "评估比较的是较旧 Opus 5.5、GPT-6 Astra，而非最新 5.6、6.3；Helium 用的是暂定价格。合作案例观察到事实、计划及校准错误，不等于临床安全验证、获批医疗产品或新 API 降价。",
+        "预印本于 12/23 提交，12/25 北京时间研究负责人公开介绍，Demis Hassabis 转发。原帖 https://x.com/SRSchmidgall/status/2136167335815975090 。"
+      ],
+      "source": "arXiv · 2612.38225（未同行评审，Google 研究团队自评）；个人 X · Samuel Schmidgall @SRSchmidgall；Demis Hassabis @demishassabis 转发（镜像）",
+      "time": "12/25 02:29（研究者 X）；12/23（预印本提交）",
+      "url": "https://arxiv.org/abs/2612.38225",
+      "hot": true
+    },
+    {
+      "id": "20261225-anthropic-lean",
+      "category": "AI 动态",
+      "tag": "数学科研",
+      "title": "Anthropic 与数学家公开量子拓扑 Lean 形式化工具链",
+      "summary": "David Jordan 和 Anthropic 工程师将大量量子拓扑数学内容转为可机器核查的 Lean 代码，重点不仅是证明，更是定义是否忠实于原始数学问题。",
+      "bullets": [
+        "作者称最终大规模编译约两周完成，包含对既有文献的形式化；针对协边假设的证明是在 Lurie 等前人工作基础上整合，不应包装为 Claude 从零独立证明。",
+        "工具链通过锁定定义、测试及审计来降低形式化定义偏差；Lean 验证的是所写命题，不保证命题忠实于文献。成果仍需领域专家独立核查，不是凝聚态实验结果。",
+        "官方 X 12/24 05:17 发布，略早于本期窗口，前一期未报，补报重要科研进展。https://x.com/AnthropicAI/status/2135847190467641383"
+      ],
+      "source": "官网 · Anthropic Science（David Jordan 客座文章）；官方 X @AnthropicAI（镜像核对）",
+      "time": "12/24 05:17（官方 X，补报）",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "hot": true
+    },
+    {
+      "id": "20261225-hy41",
+      "category": "AI 动态",
+      "tag": "国内 AI",
+      "title": "腾讯发布 Hy4.1 flash 与 INT4 开放权重，重点强化办公与电脑操作",
+      "summary": "新一代 Hy4.1 flash 支持图文与 100 万 token 上下文；强化 PPT、表格、前端编程、网页和文件操作。官方代码库已放出权重链接，使用 Tencent Hy License。",
+      "bullets": [
+        "团队报告 OSWorld 2.1 成功率 74.9%，较 Hy4 flash 增加 6.8 个百分点；跨应用与专业软件任务仍有改进空间，属于发布方评测。",
+        "API 价格维持上一代，输入/输出/命中缓存分别为每百万 token 人民币 0.5/2/0.02 元（公司更新说明及当日发布报道）。已上线 WorkBuddy 的电脑操作功能；开放权重不意味着本地推理无需高容量硬件。",
+        "官方更新日志：https://hunyuan.tencent.com/model/hy-model/update-log 。"
+      ],
+      "source": "官网 · 腾讯混元更新日志；官方 GitHub · Tencent-Hunyuan/Hy4.1-flash；新浪科技发布报道补充价格",
+      "time": "12/24（发布日）",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "hot": true
+    },
+    {
+      "id": "20261225-ga2o3-detector",
+      "category": "宽禁带半导体",
+      "tag": "国内器件",
+      "title": "合肥科学岛氧化镓 α 粒子探测器能量分辨率提升至 3.05%",
+      "summary": "合肥物质科学研究院韩运成团队改良垂直 p-NiO/β-Ga₂O₃ 异质结探测器与探测系统，将能量分辨率由团队前期 4.3% 降至 3.05%（数值越低越好）。",
+      "bullets": [
+        "结合理论模拟与实测讨论电荷收集效率和能谱性能限制，为外延质量、界面缺陷和载流子输运研究提供依据。中科院称为同类器件纪录，但新闻稿未给出对应 α 能量、偏压、面积、温度等完整参数，暂不作跨器件纪录排名。",
+        "团队此前实现 350°C 探测，不代表此次 3.05% 在 350°C 达成；相关指标也不能直接推断功率器件耐压或单粒子可靠性。",
+        "论文 DOI 10.1109/TNS.2026.3765007，12/17 正式发表，12/23 中文院方新闻、12/24 英文院方新闻；此前未收录，作为机构新报道补充。原文全文未能访问，条件待查。"
+      ],
+      "source": "机构官网 · 中国科学院合肥物质科学研究院；IEEE Transactions on Nuclear Science 论文（同行评审，院方摘要核对）",
+      "time": "12/24（院方英文发布）；12/17（论文发表，据院方供稿）",
+      "url": "https://english.hf.cas.cn/nr/rn/202612/t20261224_1252709.html",
+      "hot": true
+    },
+    {
+      "id": "20261225-kema",
+      "category": "国内半导体产业与就业",
+      "tag": "设备材料",
+      "title": "珂玛科技披露收购沈阳晶润 66.69% 股权重组预案",
+      "summary": "苏州珂玛拟以股份、可转债及现金组合方式控股沈阳晶润，后者主要研发生产适用于 12 英寸半导体设备的高纯及超高纯石英零部件。",
+      "bullets": [
+        "面向立式炉、外延设备，预案希望整合先进陶瓷、石英材料及精密加工等非金属零部件能力。",
+        "审计评估未完成，最终作价尚未确定；仍需董事会、股东会、交易所和证监会程序。就业观察：材料纯化、精密加工、颗粒污染与客户验证相关研发值得关注，未披露扩招、裁员或薪酬。"
+      ],
+      "source": "公司重组预案全文 · 珂玛科技（中财网转载）",
+      "time": "12/24 19:52（公告全文转载）；12/24（董事会）",
+      "url": "https://cfi.net.cn/p20261224001053.html",
+      "hot": true
+    },
+    {
+      "id": "20261225-huilv",
+      "category": "国内半导体产业与就业",
+      "tag": "光模块扩产",
+      "title": "湖北钧恒拟建光模块三期，规划年产 100 万支",
+      "summary": "汇绿生态控股子公司武汉钧恒与鄂州临空经济区签订项目投资合同，由湖北钧恒建设三期；规划固定资产投资 1 亿元，主要用于光模块生产设备。",
+      "bullets": [
+        "此前 6 月同意的 1.1 亿元增资已完成，湖北钧恒注册资本由 5,000 万元提升至 1.6 亿元；这不是另外新增 1.1 亿融资。",
+        "鄂州的光器件封装、光电测试、可靠性和生产工艺可作为后续就业观察方向。规划产能不等于当前产量，项目仍需依法办理前置许可；没有新增实际录用人数。"
+      ],
+      "source": "公司公告全文 · 汇绿生态 2026-122（中财网转载）",
+      "time": "12/24（签约、董事会）；12/25 06:06（公告全文转载）",
+      "url": "https://stock.cfi.cn/p20261225000030.html",
+      "hot": true
+    }
+  ]
+}
