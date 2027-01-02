@@ -1,0 +1,207 @@
+{
+  "edition": "每日简报",
+  "archiveId": "2027-01-02",
+  "date": "2027-01-02",
+  "weekday": "星期六",
+  "updatedAt": "08:04",
+  "headlineSummary": "OpenAI 确认新年重置，Codex 数据删除预计约五天；Anthropic 披露 Sift 数据误传，未核实新的 Claude Pro 额度调整。Meta、Google 未核实新模型或产品额度变化。Grok 5 Beta、River 开放权重、显式物理世界模型有新进展；国内 GaN/AlN 热输运与对华芯片贸易数据值得关注。",
+  "metrics": [
+    {
+      "label": "精选条目",
+      "value": "10"
+    },
+    {
+      "label": "简报板块",
+      "value": "3"
+    },
+    {
+      "label": "预计阅读",
+      "value": "8 min"
+    }
+  ],
+  "sections": [
+    {
+      "title": "AI 动态",
+      "summary": "OpenAI：昨日额度预告已由 Tibo 确认，另有数据删除进展。Anthropic：Sift 误传数据新增官网披露，Pro 假期额度政策未查到变化。Meta：未核实 Muse 免费额度、模型或创作工具新变化。Google：未核实新模型、套餐及额度变化。国际新增 Grok 5、River、物理世界模型及纽约州安全法；中国 AI 草案公开征求意见。Mac 离线，云端 X 直连及 nitter.cf 多账号 403；核对 Tibo 和 Anthropic 官方原帖公开镜像并尝试其他官方及负责人账号（OpenAI、OpenAIDevs、AnthropicAI、Claude、Boris、MetaAI、Alexandr Wang、GoogleDeepMind、GeminiApp、Demis、Logan），时间线覆盖受限。",
+      "itemIds": [
+        "20270102-reset",
+        "20270102-codex-deletion",
+        "20270102-claude-sift",
+        "20270102-grok5",
+        "20270102-river",
+        "20270102-simworld",
+        "20270102-ny-raise",
+        "20270102-cn-ai-law"
+      ]
+    },
+    {
+      "title": "宽禁带半导体",
+      "summary": "国内：GaN/AlN 声子热输运的频域热反射预印本，直接关联微区发热尺度及散热。国际：查阅 arXiv 材料、介观、应用物理以及期刊索引，未核实达到门槛的新器件性能或材料工作；部分期刊索引覆盖受限。凝聚态：未核实特别重大的突破，不凑数。",
+      "itemIds": [
+        "20270102-gan-aln-fdtr"
+      ]
+    },
+    {
+      "title": "国内半导体产业与就业",
+      "summary": "韩国官方数据提供中国芯片市场的贸易参照；国内没有新核实的重大产线、招聘或实际用工变动。美国 S.6088 芯片出口法案此前已报，1/1 路透仍称预计自动成为法律；截至本期政府出版局可核实的仍为国会通过稿，未确认最终生效状态，待正式文件再更新。",
+      "itemIds": [
+        "20270102-korea-china"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "20270102-reset",
+      "category": "AI 动态",
+      "tag": "额度重置",
+      "title": "Tibo 确认新年完整用量重置，后续暂无新一轮预告",
+      "summary": "1 月 1 日 09:10，OpenAI Codex 团队的 Tibo 发布新年完整用量重置信息，引用此前 5pm PST 的时间预告。这比昨日的时间推断多了明确的重置公告。",
+      "bullets": [
+        "1/1 09:10 北京时间 = 12/31 17:10 美西时间。部分用户报告 5 小时与周额度同时回满，但个人反馈不能证明所有 Plus、Pro 或 Business 用户均获相同重置。",
+        "1/2 04:22 Tibo 在回复中再次提及自己负责重置，但没有公布下一次重置时间：https://x.com/thsottiaux/status/2139094921131041121 。具体覆盖范围尚未找到官网确认。",
+        "自动额外重置不是可留存的重置卡；各账户实际余额及下次刷新时间以 https://chatgpt.com/settings/usage 为准。"
+      ],
+      "source": "重要个人 X · Tibo @thsottiaux（FxTwitter 公共镜像核对作者、原帖、引用及 UTC 时间）；官网尚未确认适用套餐",
+      "time": "1/1 09:10（公告）；1/2 04:22（后续回复）",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "hot": true
+    },
+    {
+      "id": "20270102-codex-deletion",
+      "category": "AI 动态",
+      "tag": "隐私修复",
+      "title": "Codex Git diff 误传数据：批量删除已启动，预计约 5 天",
+      "summary": "Tibo 于 1/1 14:10 更新昨日 Git diff 遥测缺陷的处置进度：删除流程已经准备完成并启动批处理，按当前速度估计需五天，团队正在寻求加速。",
+      "bullets": [
+        "这修正了此前预计美西当日完成的时间判断，不能说数据已全部删除。原始复现报告：https://github.com/openai/codex/issues/71902 。",
+        "团队此前称已经停用该功能、服务端丢弃误传事件且训练退出选项有效；这仍是团队说明，实际删除完成、影响版本范围和最终审计尚待核实。"
+      ],
+      "source": "重要个人 X · Tibo @thsottiaux（FxTwitter 公共镜像核对本次回复与父帖）；官网正式事件公告尚未确认",
+      "time": "1/1 14:10（删除进度回复）",
+      "url": "https://x.com/thsottiaux/status/2138880492208574536",
+      "hot": true
+    },
+    {
+      "id": "20270102-claude-sift",
+      "category": "AI 动态",
+      "tag": "Claude 隐私",
+      "title": "Anthropic 确认曾向反欺诈供应商误传对话标题等数据",
+      "summary": "Anthropic 新增帮助中心说明，向第三方反欺诈商 Sift 误传聊天、项目和作品标题；部分带预填内容的页面地址及已授权定位的移动端位置也可能涉及。工程负责人 Rahul Patil 道歉并承诺审计。",
+      "bullets": [
+        "官网列出的 Claude 网页和桌面端影响期为 2024 年 6 月至 2026 年 12 月，覆盖所有套餐，包括 Pro；Claude Code 网页/桌面及 Duet 的影响期分别较短。公司称完整对话、API 请求和响应没有共享，终端 Claude Code 的标题也未共享。标题有时可能包含用户原话。",
+        "定位仅涉及曾授权定位的部分移动端使用（2025/9–2026/7 发布的 app）；Anthropic 称正修复且 Sift 配合删除，尚未确认删除全部完成或哪些具体账户受影响。",
+        "官方建议更新移动端至 1.260709 或后续版本、刷新 Claude/Duet 网页并重启桌面端。Rahul 于 1/1 10:24 在官方账号说明将审计供应商及自有数据采集：https://x.com/AnthropicAI/status/2138823724597948788 。此事不等同于 Pro 额度调整。"
+      ],
+      "source": "官网 · Claude Help Center；官方 X · @AnthropicAI（Rahul Patil 署名，FxTwitter 镜像核对）",
+      "time": "1/1 10:24（官方 X）；官网说明截至 1/2 已核实，精确发布时间未列",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "hot": true
+    },
+    {
+      "id": "20270102-grok5",
+      "category": "AI 动态",
+      "tag": "新模型",
+      "title": "Grok 5 开启 Beta：工程与代码能力提升，API 测试期五折",
+      "summary": "SpaceX Super Intelligence（原 xAI）官网 12/31 发布 Grok 5 Beta，称采用 1.8 万亿参数循环 Transformer、100 万亿训练 tokens，面向编程、工程和知识工作。",
+      "bullets": [
+        "第三方 Artificial Analysis Intelligence Index：Grok 5 高/最大努力均为 60 分，Opus 5.6 为 65、GPT-6.3 Astra 为 61、Gemini 4 Neon 为 59；高努力相对最大努力在该评测成本低约 57%。https://artificialanalysis.ai/ja/articles/grok-5 。",
+        "官方展示可交互曼哈顿和旧金山 3D 场景、由手机视频重建办公室等，属于代码生成与仿真演示，不代表经过独立验证的通用物理世界模型。",
+        "需申请 Beta，官网称测试期 API 价格减半并提高限额；第三方列标准价每百万输入/缓存输入/输出 tokens 为 $2/$0.20/$6，超过 256K 上下文为 $4/$0.40/$12，实际可用性与受邀账户为准。全民开放及测试优惠截止时间未公布。"
+      ],
+      "source": "官网 · SpaceX Super Intelligence；独立评测 Artificial Analysis",
+      "time": "12/31（官网署期，未给具体时刻；1/1 进一步报道）",
+      "url": "https://spacexsi.com/news/grok-5",
+      "hot": true
+    },
+    {
+      "id": "20270102-river",
+      "category": "AI 动态",
+      "tag": "开放权重",
+      "title": "River-1-Base 发布：2.66 万亿总参数，单 token 激活约 528 亿",
+      "summary": "River AI 公布大规模稀疏 MoE 基础模型，提供权重下载；厂商称 4 人团队约 60 天完成，使用 2304 块 GB300、15.42 万亿训练 tokens，持续模型 FLOP 利用率 57.3%。",
+      "bullets": [
+        "62 层，每层 1536 个路由专家、每 token 选择 16 个，原生 100 万 token 上下文；总参数/活跃参数约 50 倍。",
+        "自建留出测试的代码与科学论文预测损失表现较强，但由团队自行设计；不是指令微调模型或已证明的聊天/编程 Agent 替代品。",
+        "权重为约 4.96 TiB 的 254 分片检查点；激活参数较少不等于可以在普通笔记本上轻松运行。许可证有下游命名要求，商用前需核实全文；独立复现仍待观察。"
+      ],
+      "source": "官网 · River AI；模型主页提供 Hugging Face 权重链接",
+      "time": "12/31（官网署期，具体时刻未列；1/1 持续公开讨论）",
+      "url": "https://river.ai/river-1-base"
+    },
+    {
+      "id": "20270102-simworld",
+      "category": "AI 动态",
+      "tag": "世界模型",
+      "title": "多伦多大学以智能体群改写物理模拟器，而非仅训练视频权重",
+      "summary": "Lunjun Zhang 与 Jimmy Ba 提出用真实机器人视频的下一帧预测误差驱动 AI 编码智能体，迭代修改显式 3D 场景重建、物理模拟与渲染程序。",
+      "bullets": [
+        "作者报告近 1 万 agent-hours 后，在留出视频上相对 Cosmos 3 Super（64B）提高约 1.2 dB PSNR，在 20 个已发表实验中有 16 个优于 MuJoCo 和 Newton（论文图 1、12、13）。",
+        "40 个自建仿真任务中的控制实验表明，显式模拟器可给语言模型提供可检验的环境反馈，不再完全依赖视频生成的视觉合理性。",
+        "论文仍为未评审预印本，成本为智能体运行时长、非 GPU-hours；选定实验更好不代表发现通用物理定律，也不是实际机器人或所有工况的独立可靠性验证。"
+      ],
+      "source": "国际 · 多伦多大学 arXiv:2612.51061（未评审预印本，图 1、12、13）",
+      "time": "1/1（公开批次）；1/1 02:17（提交）",
+      "url": "https://arxiv.org/abs/2612.51061"
+    },
+    {
+      "id": "20270102-ny-raise",
+      "category": "AI 动态",
+      "tag": "AI 治理",
+      "title": "纽约州 RAISE Act 生效，前沿模型开发者进入安全报告监管",
+      "summary": "纽约州州长办公室 1/1 确认 RAISE Act 已生效，前沿 AI 开发者须注册，并通过 RAISE Portal 报告关键安全事件。",
+      "bullets": [
+        "关键安全事件发生后按规定在 72 小时内上报；公众也可经门户提交疑似事件。监管机构已发布完成注册的大型前沿开发者名单。",
+        "适用大型前沿开发者的透明度与安全义务，不等于普通个人用户被限制使用；也不是 OpenAI、Anthropic 或 Meta 新的订阅额度。"
+      ],
+      "source": "官网 · 纽约州州长办公室与州金融服务部",
+      "time": "1/1（当地生效与公告日期，具体时刻未列）",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect"
+    },
+    {
+      "id": "20270102-cn-ai-law",
+      "category": "AI 动态",
+      "tag": "国内 AI",
+      "title": "《人工智能法（草案）》全文公开征求意见，截止 1 月 29 日",
+      "summary": "继 12/28 全国人大常委会初次审议，12/31 草案全文公开、开始征求意见，1/1 财新等进一步报道。六章 81 条建立人工智能发展与治理的总体制度框架。",
+      "bullets": [
+        "草案涵盖科研、算力、数据、人才与融资支持，拟明确生成合成物权属和智能体代理行为，并规定分级分类安全治理及关键人工智能的特殊义务。",
+        "公开征求意见期至 2027/1/29；目前仍是草案，尚未表决通过，不等于正式实施。具体条款、认定门槛和施行日期可能变化。",
+        "原始草案及司法部长说明的公开转载：https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/ 。中国人大原始页面直连未能核实，保留该来源限制。"
+      ],
+      "source": "全国人大常委会草案及说明（NPC Observer 原文转载）；财新 1/1 报道交叉核对",
+      "time": "12/31（全文公开）；1/1（后续报道）；1/29（征求意见截止）",
+      "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+    },
+    {
+      "id": "20270102-gan-aln-fdtr",
+      "category": "宽禁带半导体",
+      "tag": "GaN/AlN 热输运",
+      "title": "宽频热反射测量揭示 GaN 与 AlN 亚微米尺度有效热导趋近",
+      "summary": "国防科技大学长沙团队用 100 kHz–200 MHz 宽带频域热反射（BB-FDTR）在 300 K 比较 Si 掺杂、Fe 掺杂及未掺杂 GaN 和未掺杂 AlN 的单晶热输运。",
+      "bullets": [
+        "表 I 全频段拟合热导率（W·m⁻¹·K⁻¹）：Si:GaN 198.55±12.98、Fe:GaN 175.56±13.92、未掺杂 GaN 198.68±18.26、AlN 242.12±24.77（作者条件估计，AlN 误差来自各向同性统计基线）。Fe 样品中心值比未掺杂低 11.6%，Si 样品中心值近似相同。",
+        "在热穿透深度约 0.5 µm 时，未掺杂 GaN 与 AlN 有效热导都接近 110 W·m⁻¹·K⁻¹；Fe 掺杂样品长于约 1 µm 的声子输运贡献受到较宽范围的抑制。",
+        "实验采用 c 面或近 c 面单晶、约 70 nm Al 换能层。掺杂浓度缺失；滑窗拟合、热穿透深度与真实声子平均自由程不能直接等同。对高功率异质结构的尺度相关散热有参考价值，不是直接测得 HEMT 热阻或器件可靠性纪录。"
+      ],
+      "source": "国内 · arXiv:2612.50763（未同行评审实验预印本，表 I、图 2–4）",
+      "time": "1/1（公开批次）；12/31 23:57（提交）",
+      "url": "https://arxiv.org/abs/2612.50763",
+      "hot": true
+    },
+    {
+      "id": "20270102-korea-china",
+      "category": "国内半导体产业与就业",
+      "tag": "存储市场",
+      "title": "韩国 12 月对华芯片出口前 25 天增长 305.1%，存储价格与需求共同驱动",
+      "summary": "韩国工业通商资源部 1/1 公布 2026 年进出口初值：12 月全球芯片出口 744.5 亿美元、同比 +258.5%；12/1–25 对华芯片出口 179.1 亿美元、同比 +305.1%。",
+      "bullets": [
+        "12 月韩国全球存储芯片出口 683.5 亿美元（+323.8%），系统芯片 55.1 亿美元（+34.6%）；2026 年全年芯片出口 5341.9 亿美元（+208.1%）。行业增长主要集中于存储。",
+        "对华分品类数据只统计 12/1–25，不含最后六日；全年同口径截至 12/25 的对华芯片出口 1642.6 亿美元、同比 +252.6%。官方预计 1/15 前后发布最终值。",
+        "高售价及 AI 数据中心需求推动金额，不能把出口额增速当出货量增长，更不能由此推断国内国产化率、GaN/SiC 订单或博士薪资。对国内存储、测试、先进封装与材料设备需求是可关注的外部信号，仍须核对本土公司订单与招聘。"
+      ],
+      "source": "韩国工业通商资源部 · 2026 年 12 月及全年进出口报告（官方 PDF，1 月初值）",
+      "time": "1/1（公告日期）；2026 年 12 月及全年（统计期）",
+      "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3"
+    }
+  ]
+}
